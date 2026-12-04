@@ -1,0 +1,190 @@
+{
+  "putanja": "/it/art-fashion",
+  "url": "https://www.euroclub.hr/it/art-fashion",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/it/art-fashion",
+  "jezik": "it",
+  "naslov": "EuroClub",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [],
+  "tekst": "💬",
+  "slike": [],
+  "videi": [],
+  "poveznice": [],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "36ddb4d3cfcb494f"
+}

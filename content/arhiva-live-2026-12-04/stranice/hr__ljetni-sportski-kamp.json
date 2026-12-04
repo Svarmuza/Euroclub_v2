@@ -1,0 +1,564 @@
+{
+  "putanja": "/hr/ljetni-sportski-kamp",
+  "url": "https://www.euroclub.hr/hr/ljetni-sportski-kamp",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/ljetni-sportski-kamp",
+  "jezik": "hr",
+  "naslov": "Ljetni Sportski Kamp za Djecu i Mlade 2027 | Euroclub Vodice",
+  "opis": "⭐ Sportski kamp uz more za djecu 7-18 god. ✅ 15+ sportova na kopnu i moru ✅ Kamp s noćenjem ✅ 35+ godina iskustva ✅ 24/7 nadzor ✅ Certifikat. Rezerviraj ljeto!",
+  "og_naslov": "Ljetni Sportski Kamp za Djecu i Mlade 2027 | Euroclub Vodice",
+  "og_opis": "⭐ Sportski kamp uz more za djecu 7-18 god. ✅ 15+ sportova na kopnu i moru ✅ Kamp s noćenjem ✅ 35+ godina iskustva ✅ 24/7 nadzor ✅ Certifikat. Rezerviraj ljeto!",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/ljetni-sportski-kamp",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Engleski Ljetni Sportski Kamp\nna Moru\n\nza Djecu i Mlade"
+    },
+    {
+      "razina": 3,
+      "tekst": "15+ sportova"
+    },
+    {
+      "razina": 3,
+      "tekst": "Na kopnu i na moru"
+    },
+    {
+      "razina": 3,
+      "tekst": "24/7 nadzor i sigurnost"
+    },
+    {
+      "razina": 3,
+      "tekst": "Certifikat po završetku"
+    },
+    {
+      "razina": 2,
+      "tekst": "Sportovi u programu"
+    },
+    {
+      "razina": 3,
+      "tekst": "Sportovi na kopnu"
+    },
+    {
+      "razina": 3,
+      "tekst": "Vodeni sportovi"
+    },
+    {
+      "razina": 3,
+      "tekst": "🏆 Turniri i natjecanja"
+    },
+    {
+      "razina": 2,
+      "tekst": "O Sportskom Kampu"
+    },
+    {
+      "razina": 2,
+      "tekst": "Što nas razlikuje od ostalih kampova?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Za razliku od dnevnih kampova"
+    },
+    {
+      "razina": 3,
+      "tekst": "Za razliku od jednosportskih kampova"
+    },
+    {
+      "razina": 3,
+      "tekst": "Za razliku od kampova pod šatorima"
+    },
+    {
+      "razina": 3,
+      "tekst": "Za razliku od lokalnih kampova"
+    },
+    {
+      "razina": 2,
+      "tekst": "Tipičan dan u sportskom kampu"
+    },
+    {
+      "razina": 2,
+      "tekst": "Roditelji pitaju"
+    },
+    {
+      "razina": 2,
+      "tekst": "Dostupni termini 2027"
+    },
+    {
+      "razina": 2,
+      "tekst": "Galerija sportskog kampa"
+    },
+    {
+      "razina": 2,
+      "tekst": "Želiš još više akcije?"
+    },
+    {
+      "razina": 4,
+      "tekst": "OXFORD ENGLISH ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "razina": 4,
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN CROATIAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN GERMAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN ITALIAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN FRENCH"
+    },
+    {
+      "razina": 4,
+      "tekst": "OXFORD ENGLISH ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEADERSHIP & TEEN BUSINESS"
+    },
+    {
+      "razina": 4,
+      "tekst": "JUNIOR COUNSELOR"
+    },
+    {
+      "razina": 4,
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "razina": 4,
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN CROATIAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN GERMAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN ITALIAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEARN FRENCH"
+    }
+  ],
+  "tekst": "Engleski Ljetni Sportski Kamp\nna Moru\n\nza Djecu i Mlade\n🏆 Međunarodni sportski kamp za mlade na engleskom!\n15+ sportova na kopnu i moru\n|\nKamp s noćenjem, u sobama s WC-om\n|\n35+ godina iskustva\n\n📍 Za djecu i mlade od 7 do 18 godina\nVodice, Šibenik, Dalmacija\n\nRezerviraj mjesto za ljeto 2027\n15+ sportova\n\nNogomet, košarka, odbojka, plivanje, vodeni sportovi, atletika i još mnogo toga — na kopnu i na moru!\n\nNa kopnu i na moru\n\nKamp s vlastitom plažom, bazenom i sportskim terenima — sve na engleskom.\n\n24/7 nadzor i sigurnost\n\nProfesionalni pedagozi, treneri i odgajatelji brinu o svakom djetetu — nonstop.\n\nCertifikat po završetku\n\nSvaki polaznik dobiva Euroclub certifikat o završenom sportskom kampu.\n\nSportovi u programu\n\nSvaki dan je drugačiji — isprobaj nešto novo!\n\nSportovi na kopnu\n⚽\nNogomet\n🏀\nKošarka\n🏐\nOdbojka\n🤾\nRukomet\n🏃\nAtletika\n💪\nFitness\n🎯\nTimske igre\n🏓\nStolni tenis\nVodeni sportovi\n🏊\nPlivanje\n🤽\nVaterpolo\n🏄\nSUP\n🛶\nKajak\n🤿\nSnorkeling\n💦\nVodene igre\n🏆 Turniri i natjecanja\n\nSvaki tjedan organiziramo grupne i individualne turnire u raznim sportovima. Kamperi se mogu okušati u raznim zabavnim, intelektualnim i sportskim izazovima pokušavajući ući u Euroclub book of records ili odgovoriti na brain gym pitalice. Na kraju svakog tjedna — svečano proglašenje pobjednika i nagrade za fer igru, najbolji napredak i sportski duh!\n\nO Sportskom Kampu\n\nEuroclub Sportski Kamp nudi djeci i mladima jedinstveno međunarodno sportsko iskustvo\n u trajanju od 1-6 tjedana.\n\nProgram uključuje 20 sati tjedno sportskih aktivnosti tjedno na kopnu i u moru, uz voditelje/trenere koji prilagođavaju aktivnosti svakom polazniku. Slobodno vrijeme ispunjeno je kvizovima, plesom, leadership radionicama, igrama za rast I razvoj – u moru, na kopnu ili na bazenu. Svaku večer organiziran je Turbo pool party – samo za kampere!\n\nSlobodno vrijeme, vježbe, treninzi I natjecanja održavaju se na ENGLESKOM JEZIKU, u društvu prijatelja iz cijelog svijeta I izvornih govornika engleskom jezika.\n\nZa razliku od specijaliziranih jednosportskih kampova, mi smo višesportski kamp — kamperi isprobavaju I igraju razne sportove svaki dan: od nogometa i košarke ujutro, do plivanja, SUP-a i kajaka poslijepodne. Cilj nije stvaranje profesionalnih sportaša, već aktivno, zdravo i nezaboravno ljeto ispunjeno pokretom\n.\n\nKamp se odvija u kompleksu Imperial u Vodicama kod Šibenika. Vlastita plaža, sportski tereni i bazen su doslovno na korak — sve unutar jednog sigurnog kompleksa s nadzorom 24/7.\n\nŠto nas razlikuje od ostalih kampova?\n\nNismo samo još jedan sportski kamp — evo zašto su roditelji i djeca odabrali baš nas\n\n01\nZa razliku od dnevnih kampova\n\nMi smo kamp s noćenjem — kompletno iskustvo, ne samo par sati. Vaše dijete živi sport, dijeli sobe s prijateljima i stvara uspomene za cijeli život.\n\n02\nZa razliku od jednosportskih kampova\n\nMi smo višesportski kamp — vaše dijete isprobava 15+ sportova na kopnu i moru. Pronalazi sport koji voli, bez uskog specijaliziranja.\n\n03\nZa razliku od kampova pod šatorima\n\nSmještaj u sobama s wc-om u kompleksu Imperial u Vodicama. Plaža, bazen, sportski tereni — sve na jednom mjestu.\n\n04\nZa razliku od lokalnih kampova\n\nMeđunarodno okruženje s djecom iz 30+ zemalja. U Euroclubu – i sport je na engleskom! I sunce, more i zabava… sve na engleskom!\n\nTipičan dan u sportskom kampu\n\nSvaki dan je pun akcije — od jutra do večeri!\n\n08:00 - 08:30\nBUĐENJE\nMORNING ZUMBA\nDORUČAK\n09:00 - 10:30\n1. LEKCIJA\n10:30 - 12:00\nSLOBODNO VRIJEME\nKUPANJE\nIGRE NA PLAŽI I BAZENU\n12:00 - 13:15\n2. LEKCIJA\n13:30 - 15:00\nRUČAK\nODMOR U SOBAMA\n15:00 - 15:45\n3. LEKCIJA\nUŽINA\n16:00 - 19:00\nSLOBODNO VRIJEME\nSPORT\nKUPANJE\nNATJECANJA\nOLIMPIJSKE IGRE\n19:30 - 20:00\nVEČERA\n21:00 - 22:45\nVEČERNJA ZABAVA\ntematski zabavni programi - disko\n23:00 - 23:30\nPRIPREMA ZA POČINAK\ngašenje svjetla\nRoditelji pitaju\n\nNajčešća pitanja o sportskom kampu\n\nJe li sportski kamp siguran?\n\nApsolutno. Naši odgajatelji, treneri i pedagozi su na raspolaganju 24 sata dnevno, 7 dana u tjednu. Svi voditelji su profesionalni pedagozi ili studenti pedagogije. Kompletan kamp je unutar kompleksa Imperial u Vodicama.\n\nŠto ako moje dijete nije sportski tip?\n\nNaš kamp je za SVE razine! Ne specijaliziramo se u jednom sportu — nudimo širok raspon aktivnosti kako bi svako dijete pronašlo nešto što voli. Cilj je uživanje u pokretu, ne natjecanje za medalje.\n\nKako su djeca podijeljena po dobi?\n\nPolaznici su raspoređeni u grupe prema uzrastu: Junior (7–12 godina) i Teen (13–18 godina). Unutar svake grupe aktivnosti su prilagođene mogućnostima i interesima.\n\nNa kojem jeziku se odvija kamp?\n\nSlužbeni jezik kampa je engleski, što znači da vaše dijete ne samo da igra sport, već i stalno prakticira engleski u međunarodnom okruženju s djecom iz 30+ zemalja.\n\nŠto je uključeno u cijenu?\n\nSmještaj u sobama, puni pansion (3 obroka + međuobrok), svi sportski programi, oprema, treneri, nadzor 24/7, certifikat po završetku i pristup svim sadržajima kampa.\n\nTrebaju li djeca vlastitu sportsku opremu?\n\nOsnovna sportska oprema (lopte, reketi, SUP daske, kajaci i sl.) je osigurana u kampu. Vaše dijete treba donijeti samo osobnu sportsku odjeću, obuću za sport i kupaći kostim.\n\nDostupni termini 2027\nProgram\t20.06.\t27.06.\t04.07.\t11.07.\t18.07.\t25.07.\nEuroclub Sportski Kamp\t\n\t\n\t\n\t\n\t\n\t\n\n✓ Program je dostupan u svim terminima za Junior (7–12g) i Teen (13–18g) polaznike\n\nREZERVIRAJ MJESTO — Broj mjesta je ograničen!\nDatumi i Cijene\nGalerija sportskog kampa\nŽeliš još više akcije?\n\nDodaj Adventure paket uz sportski kamp — rafting, go-kart, jet ski, scuba diving, windsurfing, zabavni parkovi i još 15 ludih izleta i aktivnosti!\n\nSaznaj više o Adventure Paketu\nProgrami 7-12g.\nProgrami 13-18g.",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/mascot_land.png",
+      "alt": "Masckota - Sportovi na kopnu"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/football_test.jpg",
+      "alt": "Nogomet"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/kosarka_test.jpg",
+      "alt": "Košarka"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/odbojka_test.jpg",
+      "alt": "Odbojka"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/rukomet_test.jpg",
+      "alt": "Rukomet"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/atletika_test.jpg",
+      "alt": "Atletika"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/fitness_test.jpg",
+      "alt": "Fitness"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/timske_igre_test.jpg",
+      "alt": "Timske igre"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/stolni_tenis_test.jpg",
+      "alt": "Stolni tenis"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/mascot_water_new.webp",
+      "alt": "Mascota - Vodeni sportovi"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/vodene_igre_test.webp",
+      "alt": "Plivanje"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/vaterpolo_test.webp",
+      "alt": "Vaterpolo"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/sup_test.webp",
+      "alt": "SUP"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/kajak_test_v2.webp",
+      "alt": "Kajak"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/snorkeling_test.webp",
+      "alt": "Snorkeling"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/aquapark_test.webp",
+      "alt": "Vodene igre"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/euroclub_sport_1800.webp",
+      "alt": "Sportski Kamp"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/crossfit_beach_activities_600.jpg",
+      "alt": "Sports Academy photo 1"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport01.jpg",
+      "alt": "Sports Academy photo 2"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport03.jpg",
+      "alt": "Sports Academy photo 3"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport03a.jpg",
+      "alt": "Sports Academy photo 4"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport04.jpg",
+      "alt": "Sports Academy photo 5"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport_600.jpg",
+      "alt": "Sports Academy photo 6"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport_900.jpg",
+      "alt": "Sports Academy photo 7"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sportski_kamp_brodarica_600.jpg",
+      "alt": "Sports Academy photo 8"
+    }
+  ],
+  "videi": [
+    "https://www.euroclub.hr/uploads/programi/sport/sport_naslovnica.mp4",
+    "https://www.euroclub.hr/uploads/programi/adventure/adventure_program_euroclub.mp4"
+  ],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/hr/cijene",
+      "tekst": "Datumi i Cijene"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/adventure-paket",
+      "tekst": "Saznaj više o Adventure Paketu"
+    },
+    {
+      "href": "https://www.euroclub.hr/oxford-english",
+      "tekst": "OXFORD ENGLISH ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/digital-academy",
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/art-fashion",
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "href": "https://www.euroclub.hr/sports",
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-hrvatskog-jezika",
+      "tekst": "LEARN CROATIAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-njemackog-jezika",
+      "tekst": "LEARN GERMAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-talijanskog-jezika",
+      "tekst": "LEARN ITALIAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-francuskog-jezika",
+      "tekst": "LEARN FRENCH"
+    },
+    {
+      "href": "https://www.euroclub.hr/oxford-english-teen",
+      "tekst": "OXFORD ENGLISH ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/digital-academy",
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/leadership",
+      "tekst": "LEADERSHIP & TEEN BUSINESS"
+    },
+    {
+      "href": "https://www.euroclub.hr/junior-animator",
+      "tekst": "JUNIOR COUNSELOR"
+    },
+    {
+      "href": "https://www.euroclub.hr/art-fashion",
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "href": "https://www.euroclub.hr/sports",
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-hrvatskog-jezika",
+      "tekst": "LEARN CROATIAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-njemackog-jezika",
+      "tekst": "LEARN GERMAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-talijanskog-jezika",
+      "tekst": "LEARN ITALIAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/kamp-francuskog-jezika",
+      "tekst": "LEARN FRENCH"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Euroclub Sportski Kamp",
+      "description": "⭐ Sportski kamp uz more za djecu 7-18 god. ✅ 15+ sportova na kopnu i moru ✅ Kamp s noćenjem ✅ 35+ godina iskustva ✅ 24/7 nadzor ✅ Certifikat. Rezerviraj ljeto!",
+      "url": "https://euroclub.hr/hr/ljetni-sportski-kamp",
+      "image": "https://euroclub.hr/uploads/programi/sport/euroclub_sport_1800.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vodice",
+        "addressLocality": "Šibenik",
+        "addressRegion": "Šibensko-kninska županija",
+        "postalCode": "22010",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.697,
+        "longitude": 15.8637
+      },
+      "telephone": "+385-22-350-600",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    }
+  ],
+  "otisak": "940fd0d751497fbb"
+}

@@ -1,0 +1,256 @@
+jezik,razred_jezika,putanja,vrsta_2027,odluka,kanonski_url,u_sitemapu,gsc_klikovi_top30,ga4_ulazne_sesije_top30,komponenta,arhiva,arhiva_znakova
+hr,1,/hr/blog,blog,"ostaje, isti URL (lansiranje)",/hr/blog,ne,,,BlogIndex,stranice/hr__blog.json,1926
+hr,1,/hr/dnevni-raspored,dan u kampu,"ostaje, isti URL (lansiranje)",/hr/dnevni-raspored,da,16,,DailySchedulePage,stranice/hr__dnevni-raspored.json,1427
+hr,1,/hr/junior-programi,junior (7–12),301 → /hr/ljetni-kamp-za-djecu,/hr/ljetni-kamp-za-djecu,da,46,140,ProgramiPage,stranice/hr__junior-programi.json,1751
+hr,1,/hr/ljetni-kamp-za-djecu,junior (7–12),"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-za-djecu,da,249,791,JuniorCampPage,stranice/hr__ljetni-kamp-za-djecu.json,1878
+hr,1,/hr/programi,junior (7–12),301 → /hr/ljetni-kamp-za-djecu,/hr/ljetni-kamp-za-djecu,da,,,ProgramiPage,stranice/hr__programi.json,1751
+hr,1,/hr,naslovnica,"ostaje, isti URL (lansiranje)",/hr,da,1765,18715,HomePage,stranice/hr.json,3915
+hr,1,/hr/o-nama,o nama,"ostaje, isti URL (lansiranje)",/hr/o-nama,da,39,279,AboutPage,stranice/hr__o-nama.json,755
+hr,1,/hr/zasto-euroclub,o nama (spaja se),spaja se u „O nama”; 301 na novu O nama stranicu,/hr/zasto-euroclub,ne,,,ZastoEuroclubPage,stranice/hr__zasto-euroclub.json,1751
+hr,1,/hr/najcesca-pitanja,pitanja i odgovori,"ostaje, isti URL (lansiranje)",/hr/najcesca-pitanja,da,,,NajcescaPitanjaPage,stranice/hr__najcesca-pitanja.json,780
+hr,1,/hr/adventure-paket,program: adventure paket,"ostaje, isti URL (lansiranje)",/hr/adventure-paket,da,,167,AdventurePaket,stranice/hr__adventure-paket.json,1288
+hr,1,/hr/glamour-fashion-kamp,program: art & fashion,"ostaje, isti URL (lansiranje)",/hr/glamour-fashion-kamp,da,,,ArtFashionPage,stranice/hr__glamour-fashion-kamp.json,2077
+hr,1,/hr/kamp-digitalnih-vjestina,program: digitalna akademija,"ostaje, isti URL (lansiranje)",/hr/kamp-digitalnih-vjestina,da,,,DigitalAcademyPage,stranice/hr__kamp-digitalnih-vjestina.json,2219
+hr,1,/hr/ljetni-kamp-engleskog-jezika,program: engleski (oxford),"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-engleskog-jezika,da,26,308,OxfordEnglishPage,stranice/hr__ljetni-kamp-engleskog-jezika.json,2548
+hr,1,/hr/ljetni-kamp-francuskog-jezika,program: francuski jezik,"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-francuskog-jezika,da,,,KampFrancuskogJezikaPage,stranice/hr__ljetni-kamp-francuskog-jezika.json,1290
+hr,1,/hr/ljetni-kamp-hrvatskog-jezika,program: hrvatski jezik,"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-hrvatskog-jezika,da,115,149,KampHrvatskogJezikaPage,stranice/hr__ljetni-kamp-hrvatskog-jezika.json,1818
+hr,1,/hr/ljetni-kamp-javnog-nastupa,program: junior animator,"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-javnog-nastupa,da,88,85,JuniorAnimatorPage,stranice/hr__ljetni-kamp-javnog-nastupa.json,1969
+hr,1,/hr/leadership-ljetni-kamp,program: leadership,"ostaje, isti URL (lansiranje)",/hr/leadership-ljetni-kamp,da,,131,LeadershipPage,stranice/hr__leadership-ljetni-kamp.json,2090
+hr,1,/hr/ljetni-kamp-njemackog-jezika,program: njemački jezik,"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-njemackog-jezika,da,30,,KampNjemackogJezikaPage,stranice/hr__ljetni-kamp-njemackog-jezika.json,1244
+hr,1,/hr/ljetni-sportski-kamp,program: sport,"ostaje, isti URL (lansiranje)",/hr/ljetni-sportski-kamp,da,145,1409,SportsPage,stranice/hr__ljetni-sportski-kamp.json,5673
+hr,1,/hr/ljetni-kamp-talijanskog-jezika,program: talijanski jezik,"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-talijanskog-jezika,da,,,KampTalijanskogJezikaPage,stranice/hr__ljetni-kamp-talijanskog-jezika.json,1368
+hr,1,/hr/teen-challenger,program: teen challenger,"ostaje, isti URL (lansiranje)",/hr/teen-challenger,ne,,,./pages/teen-challenger,stranice/hr__teen-challenger.json,2026
+hr,1,/hr/rezervacija,rezervacija,"ostaje, isti URL (lansiranje)",/hr/rezervacija,da,18,80,./pages/rezervacija,stranice/hr__rezervacija.json,770
+hr,1,/hr/smjestaj,smještaj i prehrana,"ostaje, isti URL (lansiranje)",/hr/smjestaj,da,56,423,SmjestajPage,stranice/hr__smjestaj.json,2188
+hr,1,/hr/ljetni-kamp-za-tinejdzere,teen (13–17),"ostaje, isti URL (lansiranje)",/hr/ljetni-kamp-za-tinejdzere,da,316,963,TeenProgramPage,stranice/hr__ljetni-kamp-za-tinejdzere.json,1967
+hr,1,/hr/teen-programi,teen (13–17),301 → /hr/ljetni-kamp-za-tinejdzere,/hr/ljetni-kamp-za-tinejdzere,da,,193,./pages/teen-programi,stranice/hr__teen-programi.json,1802
+hr,1,/hr/teen-programs,teen (13–17),301 → /hr/ljetni-kamp-za-tinejdzere,/hr/ljetni-kamp-za-tinejdzere,ne,,,./pages/teen-programi,stranice/hr__teen-programs.json,1802
+hr,1,/hr/cijene,termini i cijene,"ostaje, isti URL (lansiranje)",/hr/cijene,da,373,2482,CijenePage,stranice/hr__cijene.json,2432
+en,2,/en/blog,blog,"ostaje, isti URL (lansiranje)",/en/blog,ne,,,BlogIndex,stranice/en__blog.json,406
+en,2,/en/daily-routine,dan u kampu,"ostaje, isti URL (lansiranje)",/en/daily-routine,da,,,DailyRoutinePageEn,stranice/en__daily-routine.json,1268
+en,2,/en/junior-camp,junior (7–12),301 → /en/summer-camp-for-children,/en/summer-camp-for-children,ne,,,JuniorCampPageEn,stranice/en__summer-camp-for-children.json,2443
+en,2,/en/junior-programs,junior (7–12),301 → /en/summer-camp-for-children,/en/summer-camp-for-children,da,,,JuniorProgramsPageEn,stranice/en__junior-programs.json,1805
+en,2,/en/programs,junior (7–12),301 → /en/summer-camp-for-children,/en/summer-camp-for-children,da,,,JuniorProgramsPageEn,stranice/en__programs.json,1805
+en,2,/en/summer-camp-for-children,junior (7–12),"ostaje, isti URL (lansiranje)",/en/summer-camp-for-children,da,62,347,JuniorCampPageEn,stranice/en__summer-camp-for-children.json,2443
+en,2,/en,naslovnica,"ostaje, isti URL (lansiranje)",/en,da,686,957,HomePageEn,stranice/en.json,3434
+en,2,/en/about-us,o nama,"ostaje, isti URL (lansiranje)",/en/about-us,da,,,AboutPageEn,stranice/en__about-us.json,2065
+en,2,/en/faq,pitanja i odgovori,"ostaje, isti URL (lansiranje)",/en/faq,da,,,FaqPageEn,stranice/en__faq.json,752
+en,2,/en/adventure-package,program: adventure paket,"ostaje, isti URL (lansiranje)",/en/adventure-package,da,,,./pages/en/adventure-package,stranice/en__adventure-package.json,1221
+en,2,/en/glamour-summer-academy,program: art & fashion,"ostaje, isti URL (lansiranje)",/en/glamour-summer-academy,da,,,ArtFashionPageEn,stranice/en__glamour-summer-academy.json,2277
+en,2,/en/digital-academy,program: digitalna akademija,"ostaje, isti URL (lansiranje)",/en/digital-academy,da,,,DigitalAcademyPageEn,stranice/en__digital-academy.json,1992
+en,2,/en/english-summer-camp,program: engleski (oxford),"ostaje, isti URL (lansiranje)",/en/english-summer-camp,da,,,OxfordEnglishPageEn,stranice/en__english-summer-camp.json,2028
+en,2,/en/oxford-english,program: engleski (oxford),301 → /en/english-summer-camp,/en/english-summer-camp,ne,,,OxfordEnglishPageEn,stranice/en__english-summer-camp.json,2028
+en,2,/en/french-summer-camp-croatia,program: francuski jezik,"ostaje, isti URL (lansiranje)",/en/french-summer-camp-croatia,da,,,FrenchCampPageEn,stranice/en__french-summer-camp-croatia.json,1446
+en,2,/en/learn-croatian-in-croatia,program: hrvatski jezik,"ostaje, isti URL (lansiranje)",/en/learn-croatian-in-croatia,da,,,CroatianCampPageEn,stranice/en__learn-croatian-in-croatia.json,1462
+en,2,/en/teen-summer-counselor-camp,program: junior animator,"ostaje, isti URL (lansiranje)",/en/teen-summer-counselor-camp,da,17,,JuniorAnimatorPageEn,stranice/en__teen-summer-counselor-camp.json,2032
+en,2,/en/summer-teen-leadership-camp,program: leadership,"ostaje, isti URL (lansiranje)",/en/summer-teen-leadership-camp,da,,,LeadershipPageEn,stranice/en__summer-teen-leadership-camp.json,1994
+en,2,/en/german-summer-camp-croatia,program: njemački jezik,"ostaje, isti URL (lansiranje)",/en/german-summer-camp-croatia,da,,,GermanCampPageEn,stranice/en__german-summer-camp-croatia.json,1435
+en,2,/en/sea-sun-fun,program: sea sun fun,"ostaje, isti URL (lansiranje)",/en/sea-sun-fun,ne,,,./pages/en/sea-sun-fun,stranice/en__sea-sun-fun.json,2018
+en,2,/en/sports-summer-camp,program: sport,"ostaje, isti URL (lansiranje)",/en/sports-summer-camp,da,,,SportsPageEn,stranice/en__sports-summer-camp.json,5808
+en,2,/en/italian-summer-camp-croatia,program: talijanski jezik,"ostaje, isti URL (lansiranje)",/en/italian-summer-camp-croatia,da,,,ItalianCampPageEn,stranice/en__italian-summer-camp-croatia.json,1491
+en,2,/en/teen-challenger,program: teen challenger,"ostaje, isti URL (lansiranje)",/en/teen-challenger,ne,,,./pages/en/teen-challenger,stranice/en__teen-challenger.json,2156
+en,2,/en/reservation,rezervacija,"ostaje, isti URL (lansiranje)",/en/reservation,da,,,./pages/en/reservation,stranice/en__reservation.json,612
+en,2,/en/accommodation,smještaj i prehrana,"ostaje, isti URL (lansiranje)",/en/accommodation,da,,,AccommodationPageEn,stranice/en__accommodation.json,3734
+en,2,/en/summer-camp-for-teens,teen (13–17),"ostaje, isti URL (lansiranje)",/en/summer-camp-for-teens,da,107,1209,TeenProgramPageEn,stranice/en__summer-camp-for-teens.json,3006
+en,2,/en/teen-program,teen (13–17),301 → /en/summer-camp-for-teens,/en/summer-camp-for-teens,ne,,,TeenProgramPageEn,stranice/en__summer-camp-for-teens.json,3006
+en,2,/en/teen-programs,teen (13–17),301 → /en/summer-camp-for-teens,/en/summer-camp-for-teens,da,,,TeenProgramsPageEn,stranice/en__teen-programs.json,1787
+en,2,/en/prices,termini i cijene,"ostaje, isti URL (lansiranje)",/en/prices,da,46,168,EuroclubPricesPageEn,stranice/en__prices.json,2276
+en,2,/en/teacher-form,za škole i profesore,"ostaje, isti URL (lansiranje)",/en/teacher-form,ne,,77,TeacherFormPageEn,stranice/en__teacher-form.json,14320
+de,3,/de/tagesablauf,dan u kampu,"ostaje, isti URL (ožujak)",/de/tagesablauf,da,,,DailyRoutineDe,stranice/de__tagesablauf.json,1318
+de,3,/de/junior-camp,junior (7–12),"ostaje, isti URL (ožujak)",/de/junior-camp,da,,,JuniorCampDe,stranice/de__junior-camp.json,2668
+de,3,/de/junior-programme,junior (7–12),301 → /de/junior-camp,/de/junior-camp,da,,,JuniorProgramsDe,stranice/de__junior-programme.json,2010
+de,3,/de,naslovnica,"ostaje, isti URL (ožujak)",/de,da,69,85,HomePageDe,stranice/de.json,4352
+de,3,/de/uber-uns,o nama,"ostaje, isti URL (ožujak)",/de/uber-uns,ne,,,AboutPageDe,stranice/de__uber-uns.json,2313
+de,3,/de/faq,pitanja i odgovori,"ostaje, isti URL (ožujak)",/de/faq,da,,,FaqPageDe,stranice/de__faq.json,801
+de,3,/de/abenteuer-paket,program: adventure paket,"ostaje, isti URL (ožujak)",/de/abenteuer-paket,da,,,AdventurePackageDe,stranice/de__abenteuer-paket.json,1345
+de,3,/de/kunst-mode,program: art & fashion,"ostaje, isti URL (ožujak)",/de/kunst-mode,da,,,ArtFashionPageDe,stranice/de__kunst-mode.json,2460
+de,3,/de/digital-akademie,program: digitalna akademija,"ostaje, isti URL (ožujak)",/de/digital-akademie,da,,,DigitalAcademyDe,stranice/de__digital-akademie.json,2247
+de,3,/de/oxford-english,program: engleski (oxford),"ostaje, isti URL (ožujak)",/de/oxford-english,da,,,OxfordEnglishDe,stranice/de__oxford-english.json,2148
+de,3,/de/franzoesisch-lernen,program: francuski jezik,"ostaje, isti URL (ožujak)",/de/franzoesisch-lernen,da,,,FrenchCampDe,stranice/de__franzoesisch-lernen.json,1585
+de,3,/de/kroatisch-lernen,program: hrvatski jezik,"ostaje, isti URL (ožujak)",/de/kroatisch-lernen,da,25,,CroatianCampDe,stranice/de__kroatisch-lernen.json,1635
+de,3,/de/junior-animator,program: junior animator,"ostaje, isti URL (ožujak)",/de/junior-animator,da,,,JuniorAnimatorDe,stranice/de__junior-animator.json,2290
+de,3,/de/leadership,program: leadership,"ostaje, isti URL (ožujak)",/de/leadership,da,,,LeadershipDe,stranice/de__leadership.json,2239
+de,3,/de/deutsch-lernen,program: njemački jezik,"ostaje, isti URL (ožujak)",/de/deutsch-lernen,da,,,GermanCampDe,stranice/de__deutsch-lernen.json,1534
+de,3,/de/sport-akademie,program: sport,"ostaje, isti URL (ožujak)",/de/sport-akademie,da,,,SportAkademieDe,stranice/de__sport-akademie.json,2163
+de,3,/de/italienisch-lernen,program: talijanski jezik,"ostaje, isti URL (ožujak)",/de/italienisch-lernen,da,,,ItalianCampDe,stranice/de__italienisch-lernen.json,1675
+de,3,/de/teen-challenger,program: teen challenger,"ostaje, isti URL (ožujak)",/de/teen-challenger,ne,,,TeenChallengerDe,stranice/de__teen-challenger.json,2326
+de,3,/de/unterkunft,smještaj i prehrana,"ostaje, isti URL (ožujak)",/de/unterkunft,da,,,AccommodationDe,stranice/de__unterkunft.json,3310
+de,3,/de/teen-programm,teen (13–17),"ostaje, isti URL (ožujak)",/de/teen-programm,da,,,TeenProgramDe,stranice/de__teen-programm.json,3345
+de,3,/de/teen-programme,teen (13–17),301 → /de/teen-programm,/de/teen-programm,da,,,TeenProgramsDe,stranice/de__teen-programme.json,2072
+de,3,/de/preise,termini i cijene,"ostaje, isti URL (ožujak)",/de/preise,da,,,PreiseDe,stranice/de__preise.json,2128
+sl,3,/sl/daily-routine,dan u kampu,"ostaje, isti URL (ožujak)",/sl/daily-routine,da,,,./pages/sl/daily-routine,stranice/sl__daily-routine.json,1197
+sl,3,/sl/junior-camp,junior (7–12),301 → /sl/programi,/sl/programi,da,,,./pages/sl/junior-camp,stranice/sl__junior-camp.json,2313
+sl,3,/sl/junior-programs,junior (7–12),301 → /sl/programi,/sl/programi,da,,,./pages/sl/junior-programs,stranice/sl__junior-programs.json,1795
+sl,3,/sl/programi,junior (7–12),"ostaje, isti URL (ožujak)",/sl/programi,da,,,./pages/sl/programi,stranice/sl__programi.json,655
+sl,3,/sl,naslovnica,"ostaje, isti URL (ožujak)",/sl,da,72,232,HomePageSl,stranice/sl.json,3972
+sl,3,/sl/about,o nama,"ostaje, isti URL (ožujak)",/sl/about,da,,,./pages/sl/about,stranice/sl__about.json,1878
+sl,3,/sl/faq,pitanja i odgovori,"ostaje, isti URL (ožujak)",/sl/faq,da,,,./pages/sl/faq,stranice/sl__faq.json,742
+sl,3,/sl/adventure-package,program: adventure paket,"ostaje, isti URL (ožujak)",/sl/adventure-package,da,,,./pages/sl/adventure-package,stranice/sl__adventure-package.json,1221
+sl,3,/sl/art-fashion,program: art & fashion,"ostaje, isti URL (ožujak)",/sl/art-fashion,da,,,./pages/sl/art-fashion,stranice/sl__art-fashion.json,2272
+sl,3,/sl/digital-academy,program: digitalna akademija,"ostaje, isti URL (ožujak)",/sl/digital-academy,da,,,./pages/sl/digital-academy,stranice/sl__digital-academy.json,1987
+sl,3,/sl/oxford-english,program: engleski (oxford),"ostaje, isti URL (ožujak)",/sl/oxford-english,da,,,./pages/sl/oxford-english,stranice/sl__oxford-english.json,1981
+sl,3,/sl/french-camp,program: francuski jezik,"ostaje, isti URL (ožujak)",/sl/french-camp,da,,,./pages/sl/french-camp,stranice/sl__french-camp.json,1443
+sl,3,/sl/croatian-camp,program: hrvatski jezik,"ostaje, isti URL (ožujak)",/sl/croatian-camp,da,,,./pages/sl/croatian-camp,stranice/sl__croatian-camp.json,1461
+sl,3,/sl/junior-animator,program: junior animator,"ostaje, isti URL (ožujak)",/sl/junior-animator,da,,,./pages/sl/junior-animator,stranice/sl__junior-animator.json,2027
+sl,3,/sl/leadership,program: leadership,"ostaje, isti URL (ožujak)",/sl/leadership,da,,,./pages/sl/leadership,stranice/sl__leadership.json,1989
+sl,3,/sl/german-camp,program: njemački jezik,"ostaje, isti URL (ožujak)",/sl/german-camp,da,,,./pages/sl/german-camp,stranice/sl__german-camp.json,1432
+sl,3,/sl/sports,program: sport,"ostaje, isti URL (ožujak)",/sl/sports,ne,,,./pages/sl/sports,stranice/sl__sports.json,1962
+sl,3,/sl/italian-camp,program: talijanski jezik,"ostaje, isti URL (ožujak)",/sl/italian-camp,da,,,./pages/sl/italian-camp,stranice/sl__italian-camp.json,1488
+sl,3,/sl/reservation,rezervacija,"ostaje, isti URL (ožujak)",/sl/reservation,da,,,./pages/sl/reservation,stranice/sl__reservation.json,612
+sl,3,/sl/accommodation,smještaj i prehrana,"ostaje, isti URL (ožujak)",/sl/accommodation,da,,,./pages/sl/accommodation,stranice/sl__accommodation.json,2871
+sl,3,/sl/teen-program,teen (13–17),"ostaje, isti URL (ožujak)",/sl/teen-program,da,,,./pages/sl/teen-program,stranice/sl__teen-program.json,2883
+sl,3,/sl/teen-programs,teen (13–17),301 → /sl/teen-program,/sl/teen-program,da,,,./pages/sl/teen-programs,stranice/sl__teen-programs.json,1785
+sl,3,/sl/euroclub-prices,termini i cijene,"ostaje, isti URL (ožujak)",/sl/euroclub-prices,ne,,,./pages/sl/euroclub-prices,stranice/sl__euroclub-prices.json,1990
+sl,3,/sl/not-found,ukida se (404 stranica),301 na naslovnicu jezika,/sl/not-found,ne,,,./pages/sl/not-found,stranice/sl__not-found.json,198
+fr,4,/fr/programme-journalier,dan u kampu,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/programme-journalier,da,,,DailyRoutineFr,stranice/fr__programme-journalier.json,1460
+fr,4,/fr/junior-programs,junior (7–12),301 → /fr/programme-junior,/fr/programme-junior,ne,,,JuniorProgramsFr,stranice/fr__junior-programs.json,2076
+fr,4,/fr/programme-junior,junior (7–12),čeka odluku F4-2 (prijevod ili 301 na EN),/fr/programme-junior,da,,,JuniorCampFr,stranice/fr__programme-junior.json,2762
+fr,4,/fr/programmes,junior (7–12),301 → /fr/programme-junior,/fr/programme-junior,ne,,,ProgramiFr,stranice/fr__programmes.json,217
+fr,4,/fr,naslovnica,čeka odluku F4-2 (prijevod ili 301 na EN),/fr,da,,,HomePageFr,stranice/fr.json,4596
+fr,4,/fr/a-propos,o nama,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/a-propos,da,,,AboutPageFr,stranice/fr__a-propos.json,984
+fr,4,/fr/about,o nama,301 → /fr/a-propos,/fr/a-propos,ne,,,AboutPageFr,stranice/fr__about.json,984
+fr,4,/fr/about-us,o nama,301 → /fr/a-propos,/fr/a-propos,ne,,,AboutPageFr,stranice/fr__about-us.json,984
+fr,4,/fr/faq,pitanja i odgovori,301 → /fr/questions-frequentes,/fr/questions-frequentes,ne,,,FaqFr,stranice/fr__faq.json,879
+fr,4,/fr/questions-frequentes,pitanja i odgovori,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/questions-frequentes,da,,,FaqFr,stranice/fr__questions-frequentes.json,879
+fr,4,/fr/forfait-aventure,program: adventure paket,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/forfait-aventure,da,,,AdventurePackageFr,stranice/fr__forfait-aventure.json,1378
+fr,4,/fr/arts-glamour,program: art & fashion,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/arts-glamour,da,,,ArtFashionFr,stranice/fr__arts-glamour.json,2558
+fr,4,/fr/academie-numerique,program: digitalna akademija,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/academie-numerique,da,,,DigitalAcademyFr,stranice/fr__academie-numerique.json,2273
+fr,4,/fr/camp-anglais,program: engleski (oxford),čeka odluku F4-2 (prijevod ili 301 na EN),/fr/camp-anglais,da,,,OxfordEnglishFr,stranice/fr__camp-anglais.json,2413
+fr,4,/fr/camp-francais,program: francuski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/camp-francais,da,,,FrenchCampFr,stranice/fr__camp-francais.json,1744
+fr,4,/fr/camp-croate,program: hrvatski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/camp-croate,da,,,CroatianCampFr,stranice/fr__camp-croate.json,1699
+fr,4,/fr/animateur-junior,program: junior animator,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/animateur-junior,da,,,JuniorAnimatorFr,stranice/fr__animateur-junior.json,2439
+fr,4,/fr/leadership-business,program: leadership,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/leadership-business,da,,,LeadershipFr,stranice/fr__leadership-business.json,2441
+fr,4,/fr/camp-allemand,program: njemački jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/camp-allemand,da,,,GermanCampFr,stranice/fr__camp-allemand.json,1652
+fr,4,/fr/mer-soleil-plaisir,program: sea sun fun,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/mer-soleil-plaisir,ne,,,SeaSunFunFr,stranice/fr__mer-soleil-plaisir.json,2295
+fr,4,/fr/camp-sport,program: sport,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/camp-sport,da,,,SportsFr,stranice/fr__camp-sport.json,2395
+fr,4,/fr/camp-italien,program: talijanski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/camp-italien,da,,,ItalianCampFr,stranice/fr__camp-italien.json,1746
+fr,4,/fr/defi-ado,program: teen challenger,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/defi-ado,ne,,,TeenChallengerFr,stranice/fr__defi-ado.json,2451
+fr,4,/fr/reservation,rezervacija,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/reservation,da,,,ReservationPageFr,stranice/fr__reservation.json,753
+fr,4,/fr/accommodation,smještaj i prehrana,301 → /fr/hebergement,/fr/hebergement,ne,,,AccommodationFr,stranice/fr__accommodation.json,1079
+fr,4,/fr/hebergement,smještaj i prehrana,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/hebergement,da,,,AccommodationFr,stranice/fr__hebergement.json,1079
+fr,4,/fr/programme-ado,teen (13–17),čeka odluku F4-2 (prijevod ili 301 na EN),/fr/programme-ado,da,,,TeenProgramFr,stranice/fr__programme-ado.json,3412
+fr,4,/fr/teen-programs,teen (13–17),301 → /fr/programme-ado,/fr/programme-ado,ne,,,TeenProgramsFr,stranice/fr__teen-programs.json,2036
+fr,4,/fr/prices,termini i cijene,301 → /fr/tarifs-euroclub,/fr/tarifs-euroclub,ne,,,EuroclubPricesFr,stranice/fr__prices.json,2162
+fr,4,/fr/tarifs-euroclub,termini i cijene,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/tarifs-euroclub,da,,,EuroclubPricesFr,stranice/fr__tarifs-euroclub.json,2162
+fr,4,/fr/formulaire-enseignant,za škole i profesore,čeka odluku F4-2 (prijevod ili 301 na EN),/fr/formulaire-enseignant,ne,,,TeacherFormFr,stranice/fr__formulaire-enseignant.json,5064
+hu,4,/hu/napi-munkarend,dan u kampu,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/napi-munkarend,da,,,DailyRoutinePageHu,stranice/hu__napi-munkarend.json,1291
+hu,4,/hu/gyerek-tabor,junior (7–12),čeka odluku F4-2 (prijevod ili 301 na EN),/hu/gyerek-tabor,da,,,JuniorProgramsPageHu,stranice/hu__gyerek-tabor.json,1957
+hu,4,/hu/junior-programok,junior (7–12),301 → /hu/gyerek-tabor,/hu/gyerek-tabor,ne,,,JuniorProgramsPageHu,stranice/hu__junior-programok.json,1957
+hu,4,/hu/junior-programs,junior (7–12),301 → /hu/gyerek-tabor,/hu/gyerek-tabor,da,,,JuniorProgramsPageHu,stranice/hu__junior-programs.json,1957
+hu,4,/hu/junior-tabor,junior (7–12),301 → /hu/gyerek-tabor,/hu/gyerek-tabor,ne,,,JuniorProgramsPageHu,stranice/hu__junior-tabor.json,1957
+hu,4,/hu/programok,junior (7–12),301 → /hu/gyerek-tabor,/hu/gyerek-tabor,ne,,,ProgramiPageHu,stranice/hu__programok.json,665
+hu,4,/hu,naslovnica,čeka odluku F4-2 (prijevod ili 301 na EN),/hu,da,,,HomePageHu,stranice/hu.json,4259
+hu,4,/hu/rolunk,o nama,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/rolunk,da,,,AboutPageHu,stranice/hu__rolunk.json,2209
+hu,4,/hu/miert-euroclub,o nama (spaja se),čeka odluku F4-2 (prijevod ili 301 na EN),/hu/miert-euroclub,ne,,,WhyEuroclubPageHu,stranice/hu__miert-euroclub.json,1958
+hu,4,/hu/faq,pitanja i odgovori,301 → /hu/gyik,/hu/gyik,ne,,,FaqPageHu,stranice/hu__faq.json,736
+hu,4,/hu/gyik,pitanja i odgovori,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/gyik,da,,,FaqPageHu,stranice/hu__gyik.json,736
+hu,4,/hu/kaland-paket,program: adventure paket,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/kaland-paket,da,,,AdventurePackagePageHu,stranice/hu__kaland-paket.json,1248
+hu,4,/hu/muveszet-es-csillogas,program: art & fashion,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/muveszet-es-csillogas,da,,,ArtFashionPageHu,stranice/hu__muveszet-es-csillogas.json,2292
+hu,4,/hu/digitalis-akademia,program: digitalna akademija,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/digitalis-akademia,da,,,DigitalAcademyPageHu,stranice/hu__digitalis-akademia.json,2187
+hu,4,/hu/oxford-angol,program: engleski (oxford),čeka odluku F4-2 (prijevod ili 301 na EN),/hu/oxford-angol,da,,,OxfordEnglishPageHu,stranice/hu__oxford-angol.json,2105
+hu,4,/hu/francia-tabor,program: francuski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/francia-tabor,da,,,FrenchCampPageHu,stranice/hu__francia-tabor.json,1539
+hu,4,/hu/horvat-tabor,program: hrvatski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/horvat-tabor,da,,,CroatianCampPageHu,stranice/hu__horvat-tabor.json,1543
+hu,4,/hu/junior-animator,program: junior animator,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/junior-animator,da,,,JuniorAnimatorPageHu,stranice/hu__junior-animator.json,2202
+hu,4,/hu/vezetes-es-uzlet,program: leadership,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/vezetes-es-uzlet,da,,,LeadershipPageHu,stranice/hu__vezetes-es-uzlet.json,2167
+hu,4,/hu/nemet-tabor,program: njemački jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/nemet-tabor,da,,,GermanCampPageHu,stranice/hu__nemet-tabor.json,1518
+hu,4,/hu/sea-sun-fun,program: sea sun fun,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/sea-sun-fun,ne,,,SeaSunFunPageHu,stranice/hu__sea-sun-fun.json,2208
+hu,4,/hu/sport,program: sport,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/sport,da,,,SportsPageHu,stranice/hu__sport.json,2126
+hu,4,/hu/olasz-tabor,program: talijanski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/olasz-tabor,da,,,ItalianCampPageHu,stranice/hu__olasz-tabor.json,1603
+hu,4,/hu/teen-challenger,program: teen challenger,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/teen-challenger,ne,,,TeenChallengerPageHu,stranice/hu__teen-challenger.json,2296
+hu,4,/hu/foglalat,rezervacija,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/foglalat,da,,,ReservationPageHu,stranice/hu__foglalat.json,635
+hu,4,/hu/szallas,smještaj i prehrana,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/szallas,da,,,AccommodationPageHu,stranice/hu__szallas.json,3145
+hu,4,/hu/teen-programs,teen (13–17),301 → /hu/tini-tabor,/hu/tini-tabor,da,,,TeenProgramsPageHu,stranice/hu__teen-programs.json,1899
+hu,4,/hu/tini-program,teen (13–17),301 → /hu/tini-tabor,/hu/tini-tabor,ne,,,TeenProgramsPageHu,stranice/hu__tini-program.json,1899
+hu,4,/hu/tini-tabor,teen (13–17),čeka odluku F4-2 (prijevod ili 301 na EN),/hu/tini-tabor,da,,,TeenProgramsPageHu,stranice/hu__tini-tabor.json,1899
+hu,4,/hu/arak,termini i cijene,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/arak,da,,,EuroclubPricesPageHu,stranice/hu__arak.json,2078
+hu,4,/hu/tanari-jelentkezes,za škole i profesore,čeka odluku F4-2 (prijevod ili 301 na EN),/hu/tanari-jelentkezes,ne,,,TeacherFormPageHu,stranice/hu__tanari-jelentkezes.json,4293
+it,4,/it/routine-giornaliera,dan u kampu,čeka odluku F4-2 (prijevod ili 301 na EN),/it/routine-giornaliera,ne,,,DailyRoutinePageIt,stranice/it__routine-giornaliera.json,240
+it,4,/it/campo-junior,junior (7–12),301 → /it/programmi,/it/programmi,da,,,CampoJuniorPageIt,stranice/it__campo-junior.json,240
+it,4,/it/programmi,junior (7–12),čeka odluku F4-2 (prijevod ili 301 na EN),/it/programmi,da,,,ProgrammiPageIt,stranice/it__programmi.json,207
+it,4,/it/programmi-junior,junior (7–12),301 → /it/programmi,/it/programmi,ne,,,ProgrammiJuniorPageIt,stranice/it__programmi-junior.json,1586
+it,4,/it,naslovnica,čeka odluku F4-2 (prijevod ili 301 na EN),/it,da,,,HomePageIt,stranice/it.json,4259
+it,4,/it/chi-siamo,o nama,čeka odluku F4-2 (prijevod ili 301 na EN),/it/chi-siamo,ne,,,AboutPageIt,stranice/it__chi-siamo.json,240
+it,4,/it/faq,pitanja i odgovori,čeka odluku F4-2 (prijevod ili 301 na EN),/it/faq,da,,,FaqPageIt,stranice/it__faq.json,784
+it,4,/it/privacy,privatnost,čeka odluku F4-2 (prijevod ili 301 na EN),/it/privacy,ne,,,PrivacyPageIt,stranice/it__privacy.json,2981
+it,4,/it/pacchetto-avventura,program: adventure paket,čeka odluku F4-2 (prijevod ili 301 na EN),/it/pacchetto-avventura,ne,,,PacchettoAvventuraPageIt,stranice/it__pacchetto-avventura.json,240
+it,4,/it/arte-moda,program: art & fashion,čeka odluku F4-2 (prijevod ili 301 na EN),/it/arte-moda,ne,,,ArtFashionPageIt,stranice/it__arte-moda.json,2423
+it,4,/it/accademia-digitale,program: digitalna akademija,čeka odluku F4-2 (prijevod ili 301 na EN),/it/accademia-digitale,ne,,,AccademiaDigitalePageIt,stranice/it__accademia-digitale.json,2196
+it,4,/it/oxford-english,program: engleski (oxford),čeka odluku F4-2 (prijevod ili 301 na EN),/it/oxford-english,da,,,OxfordEnglishPageIt,stranice/it__oxford-english.json,2283
+it,4,/it/campo-francese,program: francuski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/it/campo-francese,ne,,,FrenchCampPageIt,stranice/it__campo-francese.json,1559
+it,4,/it/campo-croato,program: hrvatski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/it/campo-croato,ne,,,CroatianCampPageIt,stranice/it__campo-croato.json,1587
+it,4,/it/junior-animator,program: junior animator,čeka odluku F4-2 (prijevod ili 301 na EN),/it/junior-animator,da,,,JuniorAnimatorPageIt,stranice/it__junior-animator.json,2236
+it,4,/it/campo-tedesco,program: njemački jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/it/campo-tedesco,ne,,,GermanCampPageIt,stranice/it__campo-tedesco.json,1585
+it,4,/it/sport,program: sport,čeka odluku F4-2 (prijevod ili 301 na EN),/it/sport,ne,,,SportPageIt,stranice/it__sport.json,2176
+it,4,/it/campo-italiano,program: talijanski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/it/campo-italiano,ne,,,ItalianCampPageIt,stranice/it__campo-italiano.json,1626
+it,4,/it/teen-challenger,program: teen challenger,čeka odluku F4-2 (prijevod ili 301 na EN),/it/teen-challenger,ne,,,TeenChallengerIt,stranice/it__teen-challenger.json,2376
+it,4,/it/prenotazione,rezervacija,čeka odluku F4-2 (prijevod ili 301 na EN),/it/prenotazione,ne,,,PrenotazionePageIt,stranice/it__prenotazione.json,677
+it,4,/it/alloggio,smještaj i prehrana,čeka odluku F4-2 (prijevod ili 301 na EN),/it/alloggio,ne,,,AlloggioPageIt,stranice/it__alloggio.json,3243
+it,4,/it/programma-teen,teen (13–17),čeka odluku F4-2 (prijevod ili 301 na EN),/it/programma-teen,da,,,ProgrammaTeenPageIt,stranice/it__programma-teen.json,3164
+it,4,/it/programmi-teen,teen (13–17),301 → /it/programma-teen,/it/programma-teen,ne,,,ProgrammiTeenPageIt,stranice/it__programmi-teen.json,2027
+it,4,/it/prezzi,termini i cijene,čeka odluku F4-2 (prijevod ili 301 na EN),/it/prezzi,ne,,,PrezziPageIt,stranice/it__prezzi.json,2171
+pl,4,/pl/harmonogram-dnia,dan u kampu,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/harmonogram-dnia,ne,,,HarmonogramDniaPl,stranice/pl__harmonogram-dnia.json,1313
+pl,4,/pl/junior-programs,junior (7–12),čeka odluku F4-2 (prijevod ili 301 na EN),/pl/junior-programs,da,,,./pages/pl/junior-programs,stranice/pl__junior-programs.json,1836
+pl,4,/pl/oboz-letni-dla-dzieci,junior (7–12),301 → /pl/junior-programs,/pl/junior-programs,da,,,JuniorCampPl,stranice/pl__oboz-letni-dla-dzieci.json,2484
+pl,4,/pl,naslovnica,čeka odluku F4-2 (prijevod ili 301 na EN),/pl,da,,,HomePagePl,stranice/pl.json,4195
+pl,4,/pl/dlaczego-euroclub,o nama,301 → /pl/o-nas,/pl/o-nas,ne,,,AboutPagePl,stranice/pl__dlaczego-euroclub.json,2177
+pl,4,/pl/o-nas,o nama,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/o-nas,ne,,,AboutPagePl,stranice/pl__o-nas.json,2177
+pl,4,/pl/faq,pitanja i odgovori,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/faq,da,,,FaqPagePl,stranice/pl__faq.json,790
+pl,4,/pl/pakiet-przygoda,program: adventure paket,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/pakiet-przygoda,da,,,AdventurePackagePl,stranice/pl__pakiet-przygoda.json,1262
+pl,4,/pl/art-fashion,program: art & fashion,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/art-fashion,da,,,./pages/pl/art-fashion,stranice/pl__art-fashion.json,2279
+pl,4,/pl/digital-academy,program: digitalna akademija,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/digital-academy,da,,,./pages/pl/digital-academy,stranice/pl__digital-academy.json,2186
+pl,4,/pl/oxford-english,program: engleski (oxford),čeka odluku F4-2 (prijevod ili 301 na EN),/pl/oxford-english,da,,,./pages/pl/oxford-english,stranice/pl__oxford-english.json,2160
+pl,4,/pl/oxford-english-teen,program: engleski (oxford),301 → /pl/oxford-english,/pl/oxford-english,ne,,,./pages/pl/oxford-english,stranice/pl__oxford-english-teen.json,2160
+pl,4,/pl/french-camp,program: francuski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/french-camp,da,,,FrenchCampPl,stranice/pl__french-camp.json,949
+pl,4,/pl/kamp-francuskog-jezika,program: francuski jezik,301 → /pl/french-camp,/pl/french-camp,ne,,,FrenchCampPl,stranice/pl__kamp-francuskog-jezika.json,949
+pl,4,/pl/croatian-camp,program: hrvatski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/croatian-camp,da,,,CroatianCampPl,stranice/pl__croatian-camp.json,1605
+pl,4,/pl/kamp-hrvatskog-jezika,program: hrvatski jezik,301 → /pl/croatian-camp,/pl/croatian-camp,ne,,,CroatianCampPl,stranice/pl__kamp-hrvatskog-jezika.json,1605
+pl,4,/pl/leadership,program: leadership,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/leadership,da,,,./pages/pl/leadership,stranice/pl__leadership.json,2193
+pl,4,/pl/german-camp,program: njemački jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/german-camp,da,,,GermanCampPl,stranice/pl__german-camp.json,927
+pl,4,/pl/kamp-njemackog-jezika,program: njemački jezik,301 → /pl/german-camp,/pl/german-camp,ne,,,GermanCampPl,stranice/pl__kamp-njemackog-jezika.json,927
+pl,4,/pl/sports,program: sport,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/sports,da,,,./pages/pl/sports,stranice/pl__sports.json,2150
+pl,4,/pl/italian-camp,program: talijanski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/italian-camp,da,,,ItalianCampPl,stranice/pl__italian-camp.json,921
+pl,4,/pl/kamp-talijanskog-jezika,program: talijanski jezik,301 → /pl/italian-camp,/pl/italian-camp,ne,,,ItalianCampPl,stranice/pl__kamp-talijanskog-jezika.json,921
+pl,4,/pl/teen-challenger,program: teen challenger,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/teen-challenger,ne,,,TeenChallengerPl,stranice/pl__teen-challenger.json,2267
+pl,4,/pl/zakwaterowanie,smještaj i prehrana,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/zakwaterowanie,ne,,,AccommodationPagePl,stranice/pl__zakwaterowanie.json,3116
+pl,4,/pl/oboz-letni-mlodziezowy,teen (13–17),301 → /pl/teen-programs,/pl/teen-programs,da,,,TeenProgramPl,stranice/pl__oboz-letni-mlodziezowy.json,3031
+pl,4,/pl/teen-programs,teen (13–17),čeka odluku F4-2 (prijevod ili 301 na EN),/pl/teen-programs,da,,,./pages/pl/teen-programs,stranice/pl__teen-programs.json,1789
+pl,4,/pl/cennik,termini i cijene,čeka odluku F4-2 (prijevod ili 301 na EN),/pl/cennik,da,,,PricesPagePl,stranice/pl__cennik.json,2087
+ru,4,/ru/ezhednevnyy-rasporyadok,dan u kampu,301 → /ru/raspisanie-dnya,/ru/raspisanie-dnya,ne,,,DnevniRasporedRu,stranice/ru__ezhednevnyy-rasporyadok.json,1439
+ru,4,/ru/raspisanie-dnya,dan u kampu,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/raspisanie-dnya,ne,,85,DnevniRasporedRu,stranice/ru__raspisanie-dnya.json,1439
+ru,4,/ru/detski-programmy,junior (7–12),301 → /ru/programmy,/ru/programmy,ne,,,JuniorProgramsRu,stranice/ru__detski-programmy.json,1981
+ru,4,/ru/detskie-programmy,junior (7–12),301 → /ru/programmy,/ru/programmy,ne,,,JuniorProgramsRu,stranice/ru__detskie-programmy.json,1981
+ru,4,/ru/detskiy-lager,junior (7–12),301 → /ru/programmy,/ru/programmy,ne,,,DetskiyLagerPageRu,stranice/ru__detskiy-lager.json,2436
+ru,4,/ru/programmy,junior (7–12),čeka odluku F4-2 (prijevod ili 301 na EN),/ru/programmy,ne,,,ProgrammyPageRu,stranice/ru__programmy.json,863
+ru,4,/ru,naslovnica,čeka odluku F4-2 (prijevod ili 301 na EN),/ru,ne,72,118,HomePageRu,stranice/ru.json,3449
+ru,4,/ru/o-nas,o nama,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/o-nas,ne,,,ONasPageRu,stranice/ru__o-nas.json,1759
+ru,4,/ru/chastye-voprosy,pitanja i odgovori,301 → /ru/faq,/ru/faq,ne,,,ChastyeVoprosyPageRu,stranice/ru__chastye-voprosy.json,737
+ru,4,/ru/faq,pitanja i odgovori,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/faq,ne,,,ChastyeVoprosyPageRu,stranice/ru__faq.json,737
+ru,4,/ru/priklyucheniye,program: adventure paket,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/priklyucheniye,ne,,,AdventurePaketRu,stranice/ru__priklyucheniye.json,1404
+ru,4,/ru/iskusstvo-i-moda,program: art & fashion,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/iskusstvo-i-moda,ne,,,ArtFashionRu,stranice/ru__iskusstvo-i-moda.json,2213
+ru,4,/ru/tsifrovaya-akademiya,program: digitalna akademija,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/tsifrovaya-akademiya,ne,,,DigitalAcademyRu,stranice/ru__tsifrovaya-akademiya.json,2301
+ru,4,/ru/oksfordskiy-angliyskiy,program: engleski (oxford),čeka odluku F4-2 (prijevod ili 301 na EN),/ru/oksfordskiy-angliyskiy,ne,,,OxfordEnglishRu,stranice/ru__oksfordskiy-angliyskiy.json,2726
+ru,4,/ru/oksfordskiy-angliyskiy-dlya-podrostkov,program: engleski (oxford),301 → /ru/oksfordskiy-angliyskiy,/ru/oksfordskiy-angliyskiy,ne,,,OxfordEnglishTeenRu,stranice/ru__oksfordskiy-angliyskiy-dlya-podrostkov.json,2160
+ru,4,/ru/lager-frantsuzskogo-yazyka,program: francuski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/lager-frantsuzskogo-yazyka,ne,,,KampFrancuskogJezikaRu,stranice/ru__lager-frantsuzskogo-yazyka.json,1472
+ru,4,/ru/lager-khorvatskogo-yazyka,program: hrvatski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/lager-khorvatskogo-yazyka,ne,,,KampHrvatskogJezikaRu,stranice/ru__lager-khorvatskogo-yazyka.json,1974
+ru,4,/ru/mladshiy-animator,program: junior animator,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/mladshiy-animator,ne,,,JuniorAnimatorRu,stranice/ru__mladshiy-animator.json,2212
+ru,4,/ru/liderstvo,program: leadership,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/liderstvo,ne,,,LeadershipRu,stranice/ru__liderstvo.json,2276
+ru,4,/ru/lager-nemetskogo-yazyka,program: njemački jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/lager-nemetskogo-yazyka,ne,,,KampNjemackogJezikaRu,stranice/ru__lager-nemetskogo-yazyka.json,1351
+ru,4,/ru/sport,program: sport,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/sport,ne,,,SportsRu,stranice/ru__sport.json,6121
+ru,4,/ru/lager-italyanskogo-yazyka,program: talijanski jezik,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/lager-italyanskogo-yazyka,ne,,,KampTalijanskogJezikaRu,stranice/ru__lager-italyanskogo-yazyka.json,1485
+ru,4,/ru/teen-challenger,program: teen challenger,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/teen-challenger,ne,,,TeenChallengerRu,stranice/ru__teen-challenger.json,2234
+ru,4,/ru/razmeshcheniye,smještaj i prehrana,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/razmeshcheniye,ne,,,RazmeshcheniyePageRu,stranice/ru__razmeshcheniye.json,2841
+ru,4,/ru/molodezhniy-lager,teen (13–17),čeka odluku F4-2 (prijevod ili 301 na EN),/ru/molodezhniy-lager,ne,,,MolodezhniyLagerPageRu,stranice/ru__molodezhniy-lager.json,2934
+ru,4,/ru/molodezhnye-programmy,teen (13–17),301 → /ru/molodezhniy-lager,/ru/molodezhniy-lager,ne,,,TeenProgramsRu,stranice/ru__molodezhnye-programmy.json,1911
+ru,4,/ru/programmy-dlya-podrostkov,teen (13–17),301 → /ru/molodezhniy-lager,/ru/molodezhniy-lager,ne,,,TeenProgramsRu,stranice/ru__programmy-dlya-podrostkov.json,1911
+ru,4,/ru/tseny,termini i cijene,čeka odluku F4-2 (prijevod ili 301 na EN),/ru/tseny,ne,,,TsenyPageRu,stranice/ru__tseny.json,2188
+,,/blog,blog,301 na HR stranicu iste vrste,/blog,ne,,,BlogIndex,stranice/blog.json,2
+,,/,naslovnica,ostaje: preusmjerava na /hr ili jezik preglednika,/,ne,1144,,LanguageRedirectPage,stranice/hr.json,3915
+,,/art-fashion,program: art & fashion,301 na HR stranicu iste vrste,/art-fashion,ne,,,ArtFashionPage,stranice/hr__glamour-fashion-kamp.json,2077
+,,/digital-academy,program: digitalna akademija,301 na HR stranicu iste vrste,/digital-academy,ne,,,DigitalAcademyPage,stranice/hr__kamp-digitalnih-vjestina.json,2219
+,,/oxford-english,program: engleski (oxford),301 na HR stranicu iste vrste,/oxford-english,ne,,,OxfordEnglishPage,stranice/hr__ljetni-kamp-engleskog-jezika.json,2548
+,,/oxford-english-teen,program: engleski (oxford),301 na HR stranicu iste vrste,/oxford-english,ne,,,./pages/oxford-english-teen,stranice/oxford-english-teen.json,1991
+,,/junior-animator,program: junior animator,301 na HR stranicu iste vrste,/junior-animator,ne,,,JuniorAnimatorPage,stranice/hr__ljetni-kamp-javnog-nastupa.json,1969
+,,/leadership,program: leadership,301 na HR stranicu iste vrste,/leadership,ne,,,LeadershipPage,stranice/hr__leadership-ljetni-kamp.json,2090
+,,/sports,program: sport,301 na HR stranicu iste vrste,/sports,ne,,,SportsPage,stranice/hr__ljetni-sportski-kamp.json,5673
+,,/location-confirm,sustav: potvrda lokacije,ostaje u starom backendu (nije SEO stranica),/potvrda-lokacije,ne,,,LocationConfirmPage,,
+,,/potvrda-lokacije,sustav: potvrda lokacije,ostaje u starom backendu (nije SEO stranica),/potvrda-lokacije,ne,,336,LocationConfirmPage,,

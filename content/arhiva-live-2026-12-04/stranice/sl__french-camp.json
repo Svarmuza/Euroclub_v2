@@ -1,0 +1,359 @@
+{
+  "putanja": "/sl/french-camp",
+  "url": "https://www.euroclub.hr/sl/french-camp",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/sl/french-camp",
+  "jezik": "sl",
+  "naslov": "French Language Camp - Euroclub | Learn French in Croatia",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/sl/french-camp",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "French Language Camp"
+    },
+    {
+      "razina": 3,
+      "tekst": "20 language + 5 culture hours"
+    },
+    {
+      "razina": 3,
+      "tekst": "Native French instructors"
+    },
+    {
+      "razina": 2,
+      "tekst": "PARLEZ & D�COUVREZ & EXPLOREZ"
+    },
+    {
+      "razina": 2,
+      "tekst": "Program Availability"
+    },
+    {
+      "razina": 4,
+      "tekst": "OXFORD ENGLISH ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "razina": 4,
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "FRENCH"
+    },
+    {
+      "razina": 4,
+      "tekst": "CROATIAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "GERMAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "ITALIAN"
+    },
+    {
+      "razina": 4,
+      "tekst": "OXFORD ENGLISH ACADEMY*"
+    },
+    {
+      "razina": 4,
+      "tekst": "LEADERSHIP & TEEN BUSINESS"
+    },
+    {
+      "razina": 4,
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "razina": 4,
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "razina": 4,
+      "tekst": "FRENCH*"
+    },
+    {
+      "razina": 4,
+      "tekst": "CROATIAN*"
+    },
+    {
+      "razina": 4,
+      "tekst": "GERMAN*"
+    },
+    {
+      "razina": 4,
+      "tekst": "ITALIAN*"
+    }
+  ],
+  "tekst": "French Language Camp\n\nImmerse yourself in French language and culture by the Adriatic Sea!\n\n1\n\nDiscover the beauty of French language through immersive conversations, cultural activities and authentic French experiences.\n\n2\n20 language + 5 culture hours\n\nFor students who want to learn French in a fun and engaging environment with native speakers.\n\n3\nNative French instructors\n\nLearn authentic French pronunciation and culture from certified native French speakers\n\nPARLEZ & D�COUVREZ & EXPLOREZ\n\nOur French Language Camp offers an immersive experience where students learn French through interactive activities, games, and cultural exploration. Native French instructors create an authentic environment where students naturally develop speaking confidence and cultural understanding.\n\nThe program includes conversation practice, French songs and games, cooking traditional French cuisine, and learning about French customs and traditions. Students participate in French theater performances and storytelling sessions that make language learning enjoyable and memorable.\n\nProgram Availability\nFrench Language Camp\t?\nPRIJAVI SE\nProgrami 7-12 let\nProgrami 13-18 let\n\nThis program can also be realized as part of our adventure package, which includes all exciting excursions from our rich selection, providing participants with additional opportunities for adventure, exploration, and unforgettable experiences.\n\nIzvedi Ve� o Pustolovskem Paketu",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/oxford/galerija/euroclub_oxford_english.webp",
+      "alt": "French Language Camp Activities"
+    }
+  ],
+  "videi": [
+    "https://www.euroclub.hr/uploads/programi/adventure/adventure_program_euroclub.mp4"
+  ],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/sl/oxford-english",
+      "tekst": "OXFORD ENGLISH ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/digital-academy",
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/art-fashion",
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/sports",
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/french-camp",
+      "tekst": "FRENCH"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/croatian-camp",
+      "tekst": "CROATIAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/german-camp",
+      "tekst": "GERMAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/italian-camp",
+      "tekst": "ITALIAN"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/oxford-english",
+      "tekst": "OXFORD ENGLISH ACADEMY*"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/leadership",
+      "tekst": "LEADERSHIP & TEEN BUSINESS"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/digital-academy",
+      "tekst": "DIGITAL ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/art-fashion",
+      "tekst": "ARTS & GLAMOUR"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/sports",
+      "tekst": "SPORTS ACADEMY"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/french-camp",
+      "tekst": "FRENCH*"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/croatian-camp",
+      "tekst": "CROATIAN*"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/german-camp",
+      "tekst": "GERMAN*"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/italian-camp",
+      "tekst": "ITALIAN*"
+    },
+    {
+      "href": "https://www.euroclub.hr/sl/adventure-package",
+      "tekst": "Izvedi Ve� o Pustolovskem Paketu"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "b42f80a609bfaaa6"
+}

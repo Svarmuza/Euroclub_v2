@@ -1,0 +1,249 @@
+{
+  "putanja": "/en/sea-sun-fun",
+  "url": "https://www.euroclub.hr/en/sea-sun-fun",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/en/sea-sun-fun",
+  "jezik": "en",
+  "naslov": "Sea, Sun & Fun - Euroclub | Carefree Summer Vacation for Kids",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/en/sea-sun-fun",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Sea, Sun & Fun"
+    },
+    {
+      "razina": 2,
+      "tekst": "The Perfect Summer Break"
+    },
+    {
+      "razina": 3,
+      "tekst": "Stress-Free Zone"
+    },
+    {
+      "razina": 3,
+      "tekst": "Sea Adventures"
+    },
+    {
+      "razina": 3,
+      "tekst": "All in English"
+    },
+    {
+      "razina": 2,
+      "tekst": "Your Child is in\nGood Hands"
+    },
+    {
+      "razina": 4,
+      "tekst": "Tailored Experiences"
+    },
+    {
+      "razina": 2,
+      "tekst": "Enhance The Experience"
+    },
+    {
+      "razina": 3,
+      "tekst": "Trips & Excursions"
+    },
+    {
+      "razina": 3,
+      "tekst": "Academic Add-ons"
+    },
+    {
+      "razina": 2,
+      "tekst": "Dates & Availability"
+    }
+  ],
+  "tekst": "NEW PROGRAM 2027\nSea, Sun & Fun\n\nA carefree summer experience designed for pure joy.\nNo classrooms. Just fun, friends, and the sea.\n\nBook Now\nExplore Program\nThe Perfect Summer Break\n\nSea, Sun & Fun is a carefree summer program designed for children who want to enjoy their holidays to the fullest—without classroom lessons and academic obligations. The focus is entirely on fun, play, and unforgettable summer experiences in a relaxed and friendly environment - all in English!\n\nStress-Free Zone\n\nA flexible daily schedule allows children to truly relax. No homework, no pressure—just pure enjoyment of the summer vacation.\n\nSea Adventures\n\nA large part of the program is spent swimming and enjoying the sea, along with outdoor games, sports, and social activities.\n\nAll in English\n\nImmersive environment where English is spoken naturally during activities, supported by dedicated group leaders throughout the day.\n\nSAFETY & CARE\nYour Child is in\nGood Hands\n\nEach group is accompanied by a dedicated group leader who takes care of the children throughout the day and ensures a safe, supportive, and enjoyable atmosphere.\n\nAs part of the experience, participants explore the nearby area of Vodice, discovering local culture, nature, and seaside life.\n\nTailored Experiences\n\nChildren are encouraged to share their interests and wishes directly with their group leader, who helps shape the program to match the group’s preferences.\n\nEnhance The Experience\nTrips & Excursions\n\nAdditional activities and excursions are available for an extra fee. Visit national parks, aqua parks, and historic cities.\n\nView Adventure Package →\nOptional\nAcademic Add-ons\n\nMiss the classroom just a little? Additional English lessons with native speakers are available for an extra fee upon request.\n\nAvailable on request\nDates & Availability\n\nJoin us for an unforgettable summer 2025\n\nSea, Sun & Fun\nFull Board & Activities\n\t\nSPACE AVAILABLE\n\t\nSPACE AVAILABLE\nReserve Your Spot\n\nSpots are filling up fast! Secure your child's summer today.",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+      "alt": "Friends having fun at Euroclub"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/en/sea-sun-fun#program-details",
+      "tekst": "Explore Program"
+    },
+    {
+      "href": "https://www.euroclub.hr/en/adventure-package",
+      "tekst": "View Adventure Package →"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "9a83bfd0f44772e8"
+}

@@ -1,0 +1,253 @@
+{
+  "putanja": "/hr/blog/kamp-kao-skola-zivota",
+  "url": "https://www.euroclub.hr/hr/blog/kamp-kao-skola-zivota",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/blog/kamp-kao-skola-zivota",
+  "jezik": "hr",
+  "naslov": "EuroClub",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/blog/kamp-kao-skola-zivota",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Kamp kao škola života: 10 stvari koje djeca nauče izvan učionice"
+    },
+    {
+      "razina": 3,
+      "tekst": "1. Briga o sebi i drugima"
+    },
+    {
+      "razina": 3,
+      "tekst": "2. Donošenje odluka"
+    },
+    {
+      "razina": 3,
+      "tekst": "3. Suočavanje s pobjedom i porazom"
+    },
+    {
+      "razina": 3,
+      "tekst": "4. Rješavanje sukoba"
+    },
+    {
+      "razina": 3,
+      "tekst": "5. Vodstvo i timski duh"
+    },
+    {
+      "razina": 3,
+      "tekst": "6. Zahvalnost i empatija"
+    },
+    {
+      "razina": 3,
+      "tekst": "7. Samopouzdanje"
+    },
+    {
+      "razina": 3,
+      "tekst": "8. Fleksibilnost"
+    },
+    {
+      "razina": 3,
+      "tekst": "9. Učenje kroz iskustvo"
+    },
+    {
+      "razina": 3,
+      "tekst": "10. Prijateljstvo"
+    },
+    {
+      "razina": 3,
+      "tekst": "Zaključak"
+    }
+  ],
+  "tekst": "← BLOG\nKamp kao škola života: 10 stvari koje djeca nauče izvan učionice\nObjavljeno: Draft\nHR\n\nUčionice su važne, ali život ima i svoje lekcije koje se uče drugačije – kroz iskustvo, igru i ljude oko nas. Kamp je upravo ta škola života. Mjesto gdje djeca rastu, uče i postaju samopouzdanija – bez testova i ocjena.\n\n1. Briga o sebi i drugima\n\nUče pospremiti sobu, pripremiti se za dan, pomoći prijatelju. Mali zadaci koji grade veliku odgovornost.\n\n2. Donošenje odluka\n\nOdabir aktivnosti ili tima potiče samostalno razmišljanje.\n\n3. Suočavanje s pobjedom i porazom\n\nUče da je obje situacije važno nositi s poštovanjem i osmijehom.\n\n4. Rješavanje sukoba\n\nNesuglasice se rješavaju razgovorom, što je ključna socijalna vještina.\n\n5. Vodstvo i timski duh\n\nPreuzimanje inicijative il slušanje drugih – oboje se uči kroz praksu.\n\n6. Zahvalnost i empatija\n\nKamp potiče zahvalnost za male stvari – obrok, prijateljstvo, dan na moru.\n\n7. Samopouzdanje\n\nKad dijete samostalno uspije nešto postići, taj osjećaj ga trajno oblikuje.\n\n8. Fleksibilnost\n\nPrilagodba promjenana plana ili vremena uči strpljenju.\n\n9. Učenje kroz iskustvo\n\nNe pamte se lekcije, nego trenuci – a oni ostaju zauvijek.\n\n10. Prijateljstvo\n\nPrijateljstva stvorena iskreno, bez pritiska, često traju godinama.\n\nZaključak\n\nKamp nije samo odmor od škole. To je prilika da djeca nauče ono najvažnije – kako živjeti, osjećati i vjerovati u sebe.\n\n←\nSvi članci",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/7-12/ljetni_kamp_za_djecu_euroclub.jpg",
+      "alt": "Kamp kao škola života: 10 stvari koje djeca nauče izvan učionice"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "← BLOG"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "←\nSvi članci"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "1e2f806fb6c747e4"
+}

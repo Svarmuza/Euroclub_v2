@@ -1,0 +1,229 @@
+{
+  "putanja": "/hr/blog/digitalni-detoks-za-djecu-u-kampu",
+  "url": "https://www.euroclub.hr/hr/blog/digitalni-detoks-za-djecu-u-kampu",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/blog/digitalni-detoks-za-djecu-u-kampu",
+  "jezik": "hr",
+  "naslov": "EuroClub",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/blog/digitalni-detoks-za-djecu-u-kampu",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Digitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana"
+    },
+    {
+      "razina": 2,
+      "tekst": "1. Manje ekrana, više iskustava"
+    },
+    {
+      "razina": 2,
+      "tekst": "2. Fokus i prisutnost"
+    },
+    {
+      "razina": 2,
+      "tekst": "3. Stvarni odnosi, ne digitalni kontakti"
+    },
+    {
+      "razina": 2,
+      "tekst": "4. Mentalni odmor koji je djeci potreban"
+    },
+    {
+      "razina": 3,
+      "tekst": "Zaključak"
+    }
+  ],
+  "tekst": "← BLOG\nDigitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana\nObjavljeno: Draft\nHR\n\nAko pitate roditelje što bi voljeli promijeniti ovog ljeta, mnogi će odgovoriti isto – manje ekrana, više stvarnog života. Upravo to nudi ljetni kamp: prostor i vrijeme gdje djeca ponovno otkrivaju razgovor, igru, prirodu i prijateljstvo – bez mobitela u ruci.\n\n1. Manje ekrana, više iskustava\n\nU Euroclub Summer Campu djeca mobitele koriste samo u dogovoreno vrijeme. Ostatak dana provode u igri, sportu i druženju. Bez notifikacija, dijete se povezuje s vlastitim mislima i okolinom, postajući prisutnije.\n\n2. Fokus i prisutnost\n\nU kampu djeca uče uživati u trenutku – gledati more, a ne ekran. To povećava emocionalnu stabilnost i koncentraciju, što se kasnije pozitivno odražava i u školi.\n\n3. Stvarni odnosi, ne digitalni kontakti\n\nOvdje nema \"lajkova\", samo pravi prijatelji i iskreni razgovori. Djeca otkrivaju ljepotu smijeha uživo, gradeći veze koje su dublje od onih na društvenim mrežama.\n\n4. Mentalni odmor koji je djeci potreban\n\nKamp pruža suprotnost stresu i uspoređivanju s interneta – prirodu, smijeh i sigurnu rutinu. Djeca se vraćaju kući emocionalno odmorna.\n\nZaključak\n\nDigitalni detoks u kampu nije ograničenje – to je dar. Roditelji dobivaju mir, a djeca ponovno otkrivaju ono najvažnije – da su sreća, prijateljstvo i igra stvarni, ne virtualni.\n\n←\nSvi članci",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/naslovnica/galerija/euroclub_sport_1800.webp",
+      "alt": "Digitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "← BLOG"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "←\nSvi članci"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "3eef634492a3ee2c"
+}

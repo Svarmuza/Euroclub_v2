@@ -1,0 +1,259 @@
+{
+  "putanja": "/en/junior-camp",
+  "url": "https://www.euroclub.hr/en/junior-camp",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/en/summer-camp-for-children",
+  "jezik": "en",
+  "naslov": "Junior Camp - Euroclub | English for children 7-12 years",
+  "opis": "Euroclub Junior camp for children 7-12 years - safe start to learning English through play, sports and fun. Specialized programs, experienced animators, 24/7 supervision.",
+  "og_naslov": "Junior Camp - Euroclub | English for children 7-12 years",
+  "og_opis": "Euroclub Junior camp for children 7-12 years - safe start to learning English through play, sports and fun. Specialized programs, experienced animators, 24/7 supervision.",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://euroclub.hr/en/junior-camp",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Euroclub Junior Camp"
+    },
+    {
+      "razina": 2,
+      "tekst": "English through play – without pressure!"
+    },
+    {
+      "razina": 3,
+      "tekst": "Working with native speakers:"
+    },
+    {
+      "razina": 2,
+      "tekst": "New friendships and a rich activity program"
+    },
+    {
+      "razina": 3,
+      "tekst": "International environment:"
+    },
+    {
+      "razina": 3,
+      "tekst": "Confidence and independence:"
+    },
+    {
+      "razina": 2,
+      "tekst": "Digital balance: turn off screens, turn on experiences!"
+    },
+    {
+      "razina": 3,
+      "tekst": "Focus on real moments:"
+    },
+    {
+      "razina": 3,
+      "tekst": "Healthy development:"
+    },
+    {
+      "razina": 2,
+      "tekst": "Safety and support for parents"
+    },
+    {
+      "razina": 3,
+      "tekst": "24/7 supervision:"
+    },
+    {
+      "razina": 3,
+      "tekst": "Transparency and communication:"
+    },
+    {
+      "razina": 2,
+      "tekst": "Adventure Package"
+    },
+    {
+      "razina": 2,
+      "tekst": "Join us this summer!"
+    }
+  ],
+  "tekst": "☀️\nEuroclub Junior Camp\n\nThe perfect summer for your child!\n\nLooking for a place where your child will spend a summer full of fun, learning and new experiences?\n\nAt Euroclub, we create opportunities for growth and a safe environment for acquiring skills that will serve them throughout their lives!\n\nEnglish through play – without pressure!\nWorking with native speakers:\n\nYour child will learn from native English speakers through interactive workshops. This is a unique opportunity to acquire authentic pronunciation and gain confidence in communication!\n\nEnglish is not learned from books – but through play, conversation and teamwork. Children acquire the language while having fun and participating in numerous activities.\n\nNew friendships and a rich activity program\nInternational environment:\n\nChildren meet and cooperate daily with peers from around the world. Through team games, quizzes and creative workshops, children connect and spontaneously create bonds that transcend borders.\n\nConfidence and independence:\n\nYour child returns home with a broader view of the world!\n\nDigital balance: turn off screens, turn on experiences!\nFocus on real moments:\n\nLimited use of technology during the program. Instead of screens – real play, sports, creative activities and friendships. Your child will connect with peers, not with a device!\n\nHealthy development:\n\nA balanced approach to technology teaches children that the best fun is in real life!\n\nSafety and support for parents\n24/7 supervision:\n\nYour children are always under supervision. Experienced animators and educators care for their safety and well-being at all times.\n\nTransparency and communication:\n\nYou have insight into your child's activities through regular updates, photos and communication with staff. We are always available!\n\nAdventure Package\n\nFor children eager for even more excitement, there's the Adventure Package! It includes additional trips, explorations and special adventures that complete the summer experience. Everything is already included in the price and provides memories that last a long time.\n\nRest assured: Your child spends the summer in a quality and meaningful way – learning, socializing and having fun in a safe and stimulating environment.\n\nMore about Adventure Package\nJoin us this summer!\n\nGive your child an unforgettable summer full of learning, fun and new friendships. Euroclub Junior Camp – where every moment counts!\n\nReserve Your Spot",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/junior_ljetni_kamp.jpg",
+      "alt": "Euroclub Junior Summer Camp"
+    }
+  ],
+  "videi": [
+    "https://www.euroclub.hr/uploads/programi/adventure/adventure_program_euroclub.mp4"
+  ],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/en/adventure-package",
+      "tekst": "More about Adventure Package"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "d9aba3166a17b5c8"
+}

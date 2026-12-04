@@ -1,0 +1,354 @@
+{
+  "putanja": "/sl/accommodation",
+  "url": "https://www.euroclub.hr/sl/accommodation",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/sl/accommodation",
+  "jezik": "sl",
+  "naslov": "Nastanitev - Euroclub | Varno in udobno bivanje ob morju",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/sl/accommodation",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Nastanitev Euroclub"
+    },
+    {
+      "razina": 2,
+      "tekst": "#Varno"
+    },
+    {
+      "razina": 2,
+      "tekst": "#Zabavno"
+    },
+    {
+      "razina": 2,
+      "tekst": "#Lokacija"
+    }
+  ],
+  "tekst": "Nastanitev Euroclub\n\nUdeleženci so nastanjeni v paviljonih v senci stoletnih borov v Vodicah pri Šibeniku. To je edino letovišče te vrste na Jadranu, ki je izključno v službi otrok in mladine.\n\nV vsakem paviljonu ena soba pri vhodu pripada učiteljem/vzgojiteljem, ki skrbijo zanje in se jim lahko obrnejo za karkoli 24 ur na dan.\n\nSobe imajo tri ali štiri postelje, lastno stranišče in tuš. Naselje ima svojo plažo in celotno območje je obdano z gostim borovim gozdom. Več plaž v mestu je oddaljenih približno deset minut hoje.\n\nPoleg restavracije za 200 otrok ima naselje odprte in zaprte prostore za pouk, 'diskoteko', zabavno sobo, zunanji 'kino' in amfiteater za zabavo in tekmovanja. Letovišče ima tudi bazen, prilagojen za vse starosti, s ležalniki in slamnatimi senčniki.\n\n#Varno\n\nNaselje Euroclub je ograjeno in rezervirano izključno za otroke in njihove spremljevalce, brez prisotnosti drugih gostov. V bližini ni hotelov ali visokofrekvenčnih turističnih objektov. Tabor je pod video nadzorom.\n\nMed bivanjem so vsi udeleženci zavarovani, za njihovo varnost pa 24 ur na dan skrbijo njihovi učitelji in animatorji, nočni čuvaji in reševalci iz vode. Prva pomoč je v taboru, dežurna ambulanta pa je 5 minut vožnje z avtomobilom od naselja.\n\n#Zabavno\n\nPoleg najčistejšega morja in plaže z morskim zabaviščnim parkom imajo na voljo nogometno, košarkarsko, rokometno igrišče, balinišče, igrišče za odbojko ali plažni nogomet, košarkarsko igrišče, pustolovščinski poligon - strelišče z zračno puško in lokom ter puščico ter morski park z igračami v morju s piramido, vodno stezo, UFO gugalnico in mnogimi drugimi. Med drugimi aktivnostmi na morju izpostavljamo SUP deske, opremo za prosto potapljanje, vodno hodno žogo, vodne skakalne ploščadi in mnoge druge. Da bi ponudili še več zabavnih vsebin, je v samem središču letovišča tudi bazen z vsemi spremljevalnimi objekti, da bi bilo bivanje še bolj zanimivo in nepozabno. V zunanjem amfiteatru vsak večer organiziramo atraktivne nočne programe iger, plesa, glasbe ter številna športna in ustvarjalna tekmovanja.\n\nZagotavljamo možnost izbire številnih izletov, da bo vaše poletje najboljše doslej. Med drugimi izstopajo rafting, karting, jet ski, laser tag, adrenalin park, Dalmaland, NP Krka, NP Kornati, PP Telašćica, otok Krapanj, ogled Zadra in mnogi drugi objekti.\n\n#Lokacija\n\nPoletni tabor Euroclub se nahaja v Vodicah pri Šibeniku. Tabor se nahaja v stoletnem borovem gozdu z dostopom do lastne plaže. Nahajamo se v bližini vseh glavnih znamenitosti tega območja, kot so mesta Split, Šibenik, Vodice in Zadar, NP Krka, NP Kornati in mnoge druge lokacije in objekti (30-60 minut vožnje). Izpostavili bi tudi NP Plitvička jezera, NP Paklenica, PP Vransko jezero, PP Velebit, med drugimi bližnjimi znamenitostmi pa izpostavljamo Sokolarski center, Etno vas Dalmati in Obiskovalski center Šibenik v kanalu Sv. Ante.",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj001.webp",
+      "alt": "Euroclub Smjestaj001"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj002.webp",
+      "alt": "Euroclub Smjestaj002"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj003.webp",
+      "alt": "Euroclub Smjestaj003"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj004.webp",
+      "alt": "Euroclub Smjestaj004"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj005.webp",
+      "alt": "Euroclub Smjestaj005"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj01.webp",
+      "alt": "Euroclub Smjestaj01"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj02.webp",
+      "alt": "Euroclub Smjestaj02"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj03.webp",
+      "alt": "Euroclub Smjestaj03"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj04.webp",
+      "alt": "Euroclub Smjestaj04"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/euroclub_smjestaj05.webp",
+      "alt": "Euroclub Smjestaj05"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost01.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost02.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost03.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost04.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost05.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost06.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost07.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sigurno/euroclub_sigurnost08.webp",
+      "alt": "Safety at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava01.webp",
+      "alt": "Zabavno activity 1"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava02.webp",
+      "alt": "Zabavno activity 3"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava03.webp",
+      "alt": "Zabavno activity 5"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava04.webp",
+      "alt": "Zabavno activity 7"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava05.webp",
+      "alt": "Zabavno activity 9"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava06.webp",
+      "alt": "Zabavno activity 11"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava07.webp",
+      "alt": "Zabavno activity 13"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava08.webp",
+      "alt": "Zabavno activity 15"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava09.jpg",
+      "alt": "Zabavno activity 17"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/zabavno/euroclub_zabava10.jpg",
+      "alt": "Zabavno activity 19"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija01.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija02.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija03.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija04.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija05.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija06.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija07.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija08.jpg",
+      "alt": "Location at Euroclub"
+    }
+  ],
+  "videi": [
+    "https://www.euroclub.hr/uploads/smjestaj/smjestaj.mp4"
+  ],
+  "poveznice": [],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "7a324e2e036d567c"
+}

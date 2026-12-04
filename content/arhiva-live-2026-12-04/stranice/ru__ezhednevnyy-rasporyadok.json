@@ -1,0 +1,213 @@
+{
+  "putanja": "/ru/ezhednevnyy-rasporyadok",
+  "url": "https://www.euroclub.hr/ru/ezhednevnyy-rasporyadok",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/ru/ezhednevnyy-rasporyadok",
+  "jezik": "ru",
+  "naslov": "Ежедневное Расписание - Euroclub | План занятий летнего лагеря",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Ежедневное расписание"
+    },
+    {
+      "razina": 2,
+      "tekst": "Ежедневное расписание занятий"
+    },
+    {
+      "razina": 3,
+      "tekst": "Готов к незабываемому лету?"
+    }
+  ],
+  "tekst": "Ежедневное расписание\n\nПлан занятий в течение дня в нашем летнем лагере\n\nУтреннее время посвящено учёбе, также для учеников предусмотрены один-два часа для участия в пляжных играх или просто для отдыха между занятиями.\n\nВо второй половине дня наши аниматоры организуют множество развлекательных активностей, турниров и соревнований, кульминацией которых являются олимпийские игры – спортивное событие, где ученики представляют и защищают свои команды в играх на скорость, ловкость и мастерство.\n\nКаждый вечер с музыкой и танцами мы организуем вечеринки и шоу на пляже или в дискотеке. Двое счастливых участников станут королём и королевой, мисс и мистером всего лагеря. Мы также подготовили ночное купание, пикник на пляже, открытый кинематографический фестиваль, караоке шоу и многое другое.\n\nЕжедневное расписание занятий\n08:00 - 08:30\nПОДЪЁМ\nУТРЕННЯЯ ЗУМБА\nЗАВТРАК\n09:00 - 10:30\n1-й УРОК\n10:30 - 12:00\nСВОБОДНОЕ ВРЕМЯ\nКУПАНИЕ, ИГРЫ НА ПЛЯЖЕ И У БАССЕЙНА\n12:00 - 13:15\n2-й УРОК\n13:30 - 15:00\nОБЕД\nОТДЫХ В КОМНАТАХ\n15:00 - 15:45\n3-й УРОК\nПОЛДНИК\n16:00 - 19:00\nСВОБОДНОЕ ВРЕМЯ\nСПОРТ, КУПАНИЕ, СОРЕВНОВАНИЯ, ОЛИМПИЙСКИЕ ИГРЫ\n19:30 - 20:00\nУЖИН\n21:00 - 22:45\nВЕЧЕРНИЕ РАЗВЛЕЧЕНИЯ\nтематические развлекательные программы - диско\n23:00 - 23:30\nПОДГОТОВКА КО СНУ\nотбой\nГотов к незабываемому лету?\n\nПрисоединяйся к нашему летнему лагерю и наслаждайся занятиями, которые подарят тебе новый опыт и дружбу на всю жизнь!\n\nПосмотреть цены и записаться",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/mascot_water_new.webp",
+      "alt": "Euroclub mascot"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/ru/tseny",
+      "tekst": "Посмотреть цены и записаться"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "ccc339c44455c487"
+}

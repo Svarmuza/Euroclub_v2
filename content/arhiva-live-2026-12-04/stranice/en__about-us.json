@@ -1,0 +1,236 @@
+{
+  "putanja": "/en/about-us",
+  "url": "https://www.euroclub.hr/en/about-us",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/en/about-us",
+  "jezik": "en",
+  "naslov": "About Us - Euroclub | 35 years of summer camp tradition",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Euroclub – international English language summer camp for children and youth"
+    },
+    {
+      "razina": 2,
+      "tekst": "English is our official language. We are cheerful, fun, educational and have a wealth of programs, activities and excursions you can join!"
+    },
+    {
+      "razina": 2,
+      "tekst": "More than fun, more than learning!"
+    },
+    {
+      "razina": 3,
+      "tekst": "Workshops"
+    },
+    {
+      "razina": 3,
+      "tekst": "Activities"
+    },
+    {
+      "razina": 3,
+      "tekst": "Digital Balance"
+    },
+    {
+      "razina": 3,
+      "tekst": "Everything in one place"
+    },
+    {
+      "razina": 2,
+      "tekst": "Study our programs and choose the one just for you!"
+    },
+    {
+      "razina": 1,
+      "tekst": "Euroclub – international English language summer camp for children and youth"
+    }
+  ],
+  "tekst": "Euroclub – international English language summer camp for children and youth\n\nOur mission is to ensure you have a summer to remember!\n\nEnglish is our official language. We are cheerful, fun, educational and have a wealth of programs, activities and excursions you can join!\n0\n\nparticipants, teachers and native speakers\n\n0\n\nfun summers – since 1991\n\n0\n\nworkshop hours of choice per week\n\n0\n\nresort exclusively for children and youth\n\nMore than fun, more than learning!\n\nWe are aware that traditional knowledge is no longer enough. That's why with us you get what you really need: think critically, make independent decisions, develop confidence and empathy, and work on effective communication and problem solving. And there's no traditional school bell – you're in nature surrounded by friends!\n\nWorkshops\n\nWorkshops in our camp cover various interests – this is where future leaders, athletes, polyglots, artists, engineers are born...\n\nActivities\n\nEvery moment is thoughtfully planned. Excursions, tournaments, aquapark, talent shows, quizzes, games, competitions... – you choose your adventure!\n\nDigital Balance\n\nWe are aware that Generation Alpha lives technology. So we won't completely deny it to them, but we will limit it in favor of laughter and socializing with friends. We use mobile phones after lunch for chatting with parents and in some fun and creative activities, and the rest of the time they are safe – and we don't miss them at all!\n\nEverything in one place\n\nThe camp is located separately from the settlement, yet has all the facilities that will be fun for you – besides the beach with aquapark, we also have our own pool! This means you have everything you need within the camp, but our experienced staff will always be nearby if you need anything. They will also organize walks and visits to the local market for you.\n\nStudy our programs and choose the one just for you!\n\nMy age is:\n\n7-12 YEARS\n13-18 YEARS\nEuroclub – international English language summer camp for children and youth\n\nOur mission is to ensure you have a summer to remember!",
+  "slike": [],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/en/junior-programs",
+      "tekst": "7-12 YEARS"
+    },
+    {
+      "href": "https://www.euroclub.hr/en/teen-programs",
+      "tekst": "13-18 YEARS"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "5d4d3d1b9efd283e"
+}

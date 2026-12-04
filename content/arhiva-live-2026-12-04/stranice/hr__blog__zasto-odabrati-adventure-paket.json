@@ -1,0 +1,225 @@
+{
+  "putanja": "/hr/blog/zasto-odabrati-adventure-paket",
+  "url": "https://www.euroclub.hr/hr/blog/zasto-odabrati-adventure-paket",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/blog/zasto-odabrati-adventure-paket",
+  "jezik": "hr",
+  "naslov": "EuroClub",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/blog/zasto-odabrati-adventure-paket",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Više od igre: zašto odabrati Adventure paket za svoje dijete"
+    },
+    {
+      "razina": 2,
+      "tekst": "Avantura kao prostor za radoznalost"
+    },
+    {
+      "razina": 2,
+      "tekst": "Timski duh i nova prijateljstva"
+    },
+    {
+      "razina": 2,
+      "tekst": "Aktivno, ali sigurno"
+    },
+    {
+      "razina": 2,
+      "tekst": "Što djeca stvarno ponesu kući"
+    }
+  ],
+  "tekst": "← BLOG\nViše od igre: zašto odabrati Adventure paket za svoje dijete\nObjavljeno: Draft\nHR\n\nPostoje ljeta koja djeca pamte po odmoru i igri, i ona koja zapamte po iskustvima koja ih promijene. Za mnoga djeca to „drugo“ ljeto dogodi se u Euroclub Adventure paketu – programu koji spaja engleski jezik, prirodu, more i pustolovine u jedno posebno iskustvo.\n\nAvantura kao prostor za radoznalost\n\nDjeca su prirodno znatiželjna. Kad im damo priliku da istražuju, njihov svijet se širi. U Adventure kampu svaki dan je ekspedicija: vožnja brodom po Kornatima, slapovi Krke, ronjenje, jedrenje na dasci, laser tag ili dan na Krapnju. Neki prvi put drže veslo ili zaranjaju. Svaki taj trenutak budi radoznalost i hrabrost.\n\nTimski duh i nova prijateljstva\n\nU Adventure programu sve se radi u grupi – bilo da je riječ o vodenom poligonu ili olimpijadi. Uče surađivati i pomagati jedni drugima. Bez mobitela, stvaraju se stvarni kontakti. Prijateljstva iz ovih zajedničkih avantura često traju cijeli život.\n\nAktivno, ali sigurno\n\nRoditelji ponekad brinu zbog riječi \"Adventure\", no u Euroclubu je sigurnost na prvom mjestu. Sve aktivnosti su vođene od strane profesionalaca, uz jasna pravila i nadzor. Zdravstvena služba je uvijek u blizini.\n\nŠto djeca stvarno ponesu kući\n\nVraćaju se s više od fotografija. Vraćaju se s osjećajem postignuća – da su uspjeli, da pripadaju i da mogu više nego što su mislili. Roditelji najčešće kažu: „Vratilo mi se dijete koje je sretnije, otvorenije i bogatije za jedno posebno iskustvo.“\n\n←\nSvi članci",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/images/blog/adventure-featured.jpg",
+      "alt": "Više od igre: zašto odabrati Adventure paket za svoje dijete"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "← BLOG"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "←\nSvi članci"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "8becb6834a458ce5"
+}

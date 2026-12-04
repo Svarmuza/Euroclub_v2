@@ -1,0 +1,298 @@
+{
+  "putanja": "/en/adventure-package",
+  "url": "https://www.euroclub.hr/en/adventure-package",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/en/adventure-package",
+  "jezik": "en",
+  "naslov": "Adventure Package - Euroclub",
+  "opis": "More action, more excitement, more of everything! Adventure package for adrenaline and adventure lovers.",
+  "og_naslov": "Adventure Package - Euroclub",
+  "og_opis": "More action, more excitement, more of everything! Adventure package for adrenaline and adventure lovers.",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://euroclub.hr/en/adventure-package",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "ADVENTURE PACKAGE"
+    },
+    {
+      "razina": 2,
+      "tekst": "Our Unforgettable Trips"
+    },
+    {
+      "razina": 3,
+      "tekst": "Boat Trip - Kornati National Park"
+    },
+    {
+      "razina": 3,
+      "tekst": "Wind Surfing"
+    },
+    {
+      "razina": 3,
+      "tekst": "Rafting on Cetina River"
+    },
+    {
+      "razina": 3,
+      "tekst": "Split Shopping + Go Kart"
+    },
+    {
+      "razina": 3,
+      "tekst": "Scuba Diving"
+    },
+    {
+      "razina": 3,
+      "tekst": "VR LASER TAG"
+    },
+    {
+      "razina": 3,
+      "tekst": "Krka National Park"
+    },
+    {
+      "razina": 3,
+      "tekst": "Jet Ski & Tube"
+    },
+    {
+      "razina": 3,
+      "tekst": "Dalmaland Amusement Park"
+    },
+    {
+      "razina": 2,
+      "tekst": "Why Choose ADVENTURE PACKAGE?"
+    },
+    {
+      "razina": 3,
+      "tekst": "More Time"
+    },
+    {
+      "razina": 3,
+      "tekst": "Builds Courage"
+    },
+    {
+      "razina": 3,
+      "tekst": "Perfect Balance"
+    },
+    {
+      "razina": 3,
+      "tekst": "Ideal for Adventurers"
+    },
+    {
+      "razina": 2,
+      "tekst": "Join the generation that doesn't wait for adventure – it creates it!"
+    }
+  ],
+  "tekst": "ADVENTURE PACKAGE\n\nMore action, more excitement, more of everything!\n\nIf you're looking for even more adrenaline, adventure, and fun, choose the ADVENTURE PACKAGE – a camp add-on that turns your summer into a real adventure!\n\nIt's designed for campers who want extra experiences, challenges, and exploration, and you can choose it for 2 to 8 weeks of stay – as much adventure as you want!\n\nMore days mean more friends, more confidence, and – even more action!\n\nOur Unforgettable Trips\nBoat Trip - Kornati National Park\nWind Surfing\nRafting on Cetina River\nSplit Shopping + Go Kart\nScuba Diving\nVR LASER TAG\nKrka National Park\nJet Ski & Tube\nDalmaland Amusement Park\nWhy Choose ADVENTURE PACKAGE?\n⏱️\nMore Time\n\nAt least two weeks full of experiences and new friendships.\n\n💪\nBuilds Courage\n\nIndependence and team spirit through every challenge.\n\n⚖️\nPerfect Balance\n\nBetween active vacation and learning through experience.\n\n🌟\nIdeal for Adventurers\n\nFor children who want to explore, learn, and live life to the fullest.\n\nJoin the generation that doesn't wait for adventure – it creates it!\n\n👉 Reserve your spot in the ADVENTURE PACKAGE today and discover how exciting life is when every day brings a new story.\n\nBook Now",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/boat%20trip%20kornati.webp",
+      "alt": "Boat Trip - Kornati National Park"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/wind_surfing.webp",
+      "alt": "Wind Surfing"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/Rafting%20river%20cetina.webp",
+      "alt": "Rafting on Cetina River"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/go%20kart.webp",
+      "alt": "Split Shopping + Go Kart"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/euroclub_scuba_diving_brodarica_thumb.webp",
+      "alt": "Scuba Diving"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/Laser%20tag.webp",
+      "alt": "VR LASER TAG"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/Krka%20national%20park.webp",
+      "alt": "Krka National Park"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/jetski.webp",
+      "alt": "Jet Ski & Tube"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/7-12/izleti/Dalmaland.webp",
+      "alt": "Dalmaland Amusement Park"
+    }
+  ],
+  "videi": [
+    "https://www.euroclub.hr/uploads/programi/adventure/adventure_program_euroclub.mp4"
+  ],
+  "poveznice": [],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "e77fce1a2c82d168"
+}

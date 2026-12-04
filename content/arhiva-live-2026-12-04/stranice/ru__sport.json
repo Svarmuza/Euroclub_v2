@@ -1,0 +1,560 @@
+{
+  "putanja": "/ru/sport",
+  "url": "https://www.euroclub.hr/ru/sport",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/ru/sport",
+  "jezik": "ru",
+  "naslov": "Летний Спортивный Лагерь для Детей и Молодёжи 2027 | Euroclub Водице",
+  "opis": "⭐ Спортивный лагерь на море для детей 7-18 лет. ✅ 15+ видов спорта на суше и море ✅ Лагерь с проживанием ✅ 35+ лет опыта ✅ 24/7 надзор ✅ Сертификат. Забронируй лето!",
+  "og_naslov": "Летний Спортивный Лагерь для Детей и Молодёжи 2027 | Euroclub Водице",
+  "og_opis": "⭐ Спортивный лагерь на море для детей 7-18 лет. ✅ 15+ видов спорта на суше и море ✅ Лагерь с проживанием ✅ 35+ лет опыта ✅ 24/7 надзор ✅ Сертификат. Забронируй лето!",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/ru/sport",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Английский Летний Спортивный Лагерь\nна Море\n\nдля Детей и Молодёжи"
+    },
+    {
+      "razina": 3,
+      "tekst": "15+ видов спорта"
+    },
+    {
+      "razina": 3,
+      "tekst": "На суше и на море"
+    },
+    {
+      "razina": 3,
+      "tekst": "24/7 надзор и безопасность"
+    },
+    {
+      "razina": 3,
+      "tekst": "Сертификат по завершении"
+    },
+    {
+      "razina": 2,
+      "tekst": "Виды спорта в программе"
+    },
+    {
+      "razina": 3,
+      "tekst": "Спорт на суше"
+    },
+    {
+      "razina": 3,
+      "tekst": "Водные виды спорта"
+    },
+    {
+      "razina": 3,
+      "tekst": "🏆 Турниры и соревнования"
+    },
+    {
+      "razina": 2,
+      "tekst": "О Спортивном Лагере"
+    },
+    {
+      "razina": 2,
+      "tekst": "Что отличает нас от других лагерей?"
+    },
+    {
+      "razina": 3,
+      "tekst": "В отличие от дневных лагерей"
+    },
+    {
+      "razina": 3,
+      "tekst": "В отличие от односпортивных лагерей"
+    },
+    {
+      "razina": 3,
+      "tekst": "В отличие от лагерей под палатками"
+    },
+    {
+      "razina": 3,
+      "tekst": "В отличие от местных лагерей"
+    },
+    {
+      "razina": 2,
+      "tekst": "Типичный день в спортивном лагере"
+    },
+    {
+      "razina": 2,
+      "tekst": "Родители спрашивают"
+    },
+    {
+      "razina": 2,
+      "tekst": "Доступные смены 2027"
+    },
+    {
+      "razina": 2,
+      "tekst": "Галерея спортивного лагеря"
+    },
+    {
+      "razina": 2,
+      "tekst": "Хочешь ещё больше экшена?"
+    },
+    {
+      "razina": 4,
+      "tekst": "ОКСФОРДСКАЯ АНГЛИЙСКАЯ АКАДЕМИЯ"
+    },
+    {
+      "razina": 4,
+      "tekst": "ЦИФРОВАЯ АКАДЕМИЯ"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИСКУССТВО И МОДА"
+    },
+    {
+      "razina": 4,
+      "tekst": "СПОРТИВНЫЙ ЛАГЕРЬ"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ ХОРВАТСКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ НЕМЕЦКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ ИТАЛЬЯНСКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ ФРАНЦУЗСКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ОКСФОРДСКАЯ АНГЛИЙСКАЯ АКАДЕМИЯ"
+    },
+    {
+      "razina": 4,
+      "tekst": "ЦИФРОВАЯ АКАДЕМИЯ"
+    },
+    {
+      "razina": 4,
+      "tekst": "ЛИДЕРСТВО И БИЗНЕС"
+    },
+    {
+      "razina": 4,
+      "tekst": "МЛАДШИЙ АНИМАТОР"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИСКУССТВО И МОДА"
+    },
+    {
+      "razina": 4,
+      "tekst": "СПОРТИВНЫЙ ЛАГЕРЬ"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ ХОРВАТСКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ НЕМЕЦКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ ИТАЛЬЯНСКОГО"
+    },
+    {
+      "razina": 4,
+      "tekst": "ИЗУЧЕНИЕ ФРАНЦУЗСКОГО"
+    }
+  ],
+  "tekst": "Английский Летний Спортивный Лагерь\nна Море\n\nдля Детей и Молодёжи\n🏆 Единственный международный спортивный лагерь для молодёжи на английском!\n15+ видов спорта на суше и море\n|\nЛагерь с проживанием, в комнатах с санузлом\n|\n35+ лет опыта\n\n📍 Для детей и молодёжи от 7 до 18 лет\nВодице, Шибеник, Далмация\n\nЗабронировать место на лето 2027\n15+ видов спорта\n\nФутбол, баскетбол, волейбол, плавание, водные виды спорта, атлетика и многое другое — на суше и на море!\n\nНа суше и на море\n\nЕдинственный лагерь с собственным пляжем, бассейном и спортивными площадками — всё на английском.\n\n24/7 надзор и безопасность\n\nПрофессиональные педагоги, тренеры и воспитатели заботятся о каждом ребёнке — круглосуточно.\n\nСертификат по завершении\n\nКаждый участник получает сертификат Euroclub о пройденном спортивном лагере.\n\nВиды спорта в программе\n\nКаждый день — разный — попробуй что-то новое!\n\nСпорт на суше\n⚽\nФутбол\n🏀\nБаскетбол\n🏐\nВолейбол\n🤾\nГандбол\n🏃\nАтлетика\n💪\nФитнес\n🎯\nКомандные игры\n🏓\nНастольный теннис\nВодные виды спорта\n🏊\nПлавание\n🤽\nВодное поло\n🏄\nСУП\n🛶\nКаякинг\n🤿\nСноркелинг\n💦\nВодные игры\n🏆 Турниры и соревнования\n\nКаждую неделю мы организуем групповые и индивидуальные турниры по различным видам спорта. Лагерники могут попробовать себя в различных развлекательных, интеллектуальных и спортивных испытаниях, пытаясь попасть в книгу рекордов Euroclub или ответить на вопросы brain gym. В конце каждой недели — торжественное объявление победителей и награды за честную игру, лучший прогресс и спортивный дух!\n\nО Спортивном Лагере\n\nEuroclub Спортивный Лагерь предлагает детям и молодёжи уникальный международный спортивный опыт\n продолжительностью 1-6 недель.\n\nПрограмма включает 20 часов спортивных активностей в неделю на суше и на море, с руководителями/тренерами, которые адаптируют активности для каждого участника. Свободное время наполнено викторинами, танцами, лидерскими мастерскими, играми для роста и развития — на море, на суше или у бассейна. Каждый вечер организован Турбо бассейн-пати — только для лагерников!\n\nСвободное время, упражнения, тренировки и соревнования проходят на АНГЛИЙСКОМ ЯЗЫКЕ, в компании друзей со всего мира и носителей английского языка.\n\nВ отличие от специализированных односпортивных лагерей, мы являемся мультиспортивным лагерем — лагерники пробуют и играют в различные виды спорта каждый день: от футбола и баскетбола утром, до плавания, СУП и каякинга после обеда. Цель — не создание профессиональных спортсменов, а активное, здоровое и незабываемое лето, наполненное движением\n.\n\nЛагерь проходит в Euroclub курорте в Водице у Шибеника — единственном курорте исключительно для молодёжи на Адриатике. Собственный пляж, спортивные площадки и бассейн буквально в шаге — всё в одном безопасном комплексе с надзором 24/7.\n\nЧто отличает нас от других лагерей?\n\nМы не просто ещё один спортивный лагерь — вот почему родители и дети выбрали именно нас\n\n01\nВ отличие от дневных лагерей\n\nМы лагерь с проживанием — полный опыт, а не пара часов. Ваш ребёнок живёт спортом, делит комнаты с друзьями и создаёт воспоминания на всю жизнь.\n\n02\nВ отличие от односпортивных лагерей\n\nМы мультиспортивный лагерь — ваш ребёнок пробует 15+ видов спорта на суше и море. Находит спорт, который любит, без узкой специализации.\n\n03\nВ отличие от лагерей под палатками\n\nПроживание в комнатах с санузлом в Euroclub курорте только для молодёжи. Частный пляж, бассейн, спортивные площадки — всё в одном месте.\n\n04\nВ отличие от местных лагерей\n\nМеждународная среда с детьми из 30+ стран. В Euroclub — даже спорт на английском! И солнце, море и веселье... всё на английском!\n\nТипичный день в спортивном лагере\n\nКаждый день полон активности — от утра до вечера!\n\n08:00 - 08:30\nПОДЪЁМ\nУТРЕННЯЯ ЗУМБА\nЗАВТРАК\n09:00 - 10:30\n1-й УРОК\n10:30 - 12:00\nСВОБОДНОЕ ВРЕМЯ\nКУПАНИЕ\nИГРЫ НА ПЛЯЖЕ И У БАССЕЙНА\n12:00 - 13:15\n2-й УРОК\n13:30 - 15:00\nОБЕД\nОТДЫХ В КОМНАТАХ\n15:00 - 15:45\n3-й УРОК\nПОЛДНИК\n16:00 - 19:00\nСВОБОДНОЕ ВРЕМЯ\nСПОРТ\nКУПАНИЕ\nСОРЕВНОВАНИЯ\nОЛИМПИЙСКИЕ ИГРЫ\n19:30 - 20:00\nУЖИН\n21:00 - 22:45\nВЕЧЕРНЯЯ ВЕЧЕРИНКА\nтематические развлекательные программы - диско\n23:00 - 23:30\nПОДГОТОВКА КО СНУ\nотбой\nРодители спрашивают\n\nЧасто задаваемые вопросы о спортивном лагере\n\nБезопасен ли спортивный лагерь?\n\nАбсолютно. Наши воспитатели, тренеры и педагоги доступны 24 часа в сутки, 7 дней в неделю. Все руководители являются профессиональными педагогами или студентами педагогических вузов. Весь лагерь находится на огороженной территории курорта исключительно для молодёжи.\n\nЧто если моё дитя не спортивный тип?\n\nНаш лагерь для ВСЕХ уровней! Мы не специализируемся на одном виде спорта — предлагаем широкий спектр активностей, чтобы каждый ребёнок нашёл что-то по душе. Цель — удовольствие от движения, не соревнование за медали.\n\nКак дети разделены по возрасту?\n\nУчастники распределяются в группы по возрасту: Юниор (7–12 лет) и Тинейджер (13–18 лет). Внутри каждой группы активности адаптируются к возможностям и интересам.\n\nНа каком языке проходит лагерь?\n\nОфициальный язык лагеря — английский, что означает, что ваш ребёнок не только занимается спортом, но и постоянно практикует английский в международной среде с детьми из 30+ стран.\n\nЧто включено в стоимость?\n\nПроживание в комнатах, полный пансион (3 приёма пищи + перекусы), все спортивные программы, оборудование, тренеры, надзор 24/7, сертификат по завершении и доступ ко всем объектам лагеря.\n\nНужна ли детям своя спортивная экипировка?\n\nОсновное спортивное оборудование (мячи, ракетки, СУП доски, каяки и т.д.) обеспечено в лагере. Вашему ребёнку нужно только привезти личную спортивную одежду, обувь для спорта и купальник.\n\nДоступные смены 2027\nПрограмма\t20.06.\t27.06.\t04.07.\t11.07.\t18.07.\t25.07.\nEuroclub Спортивный Лагерь\t\n\t\n\t\n\t\n\t\n\t\n\n✓ Программа доступна во все смены для Юниоров (7–12 лет) и Тинейджеров (13–18 лет)\n\nЗАБРОНИРОВАТЬ МЕСТО — Количество мест ограничено!\nГалерея спортивного лагеря\nХочешь ещё больше экшена?\n\nДобавь Пакет Приключений к спортивному лагерю — рафтинг, картинг, гидроциклы, скуба-дайвинг, виндсёрфинг, парки развлечений и ещё 15 крутых экскурсий и активностей!\n\nУзнать больше о Пакете Приключений\nПрограммы 7-12 лет\nПрограммы 13-18 лет",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/mascot_land.png",
+      "alt": "Маскот - Спорт на суше"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/football_test.jpg",
+      "alt": "Футбол"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/kosarka_test.jpg",
+      "alt": "Баскетбол"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/odbojka_test.jpg",
+      "alt": "Волейбол"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/rukomet_test.jpg",
+      "alt": "Гандбол"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/atletika_test.jpg",
+      "alt": "Атлетика"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/fitness_test.jpg",
+      "alt": "Фитнес"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/timske_igre_test.jpg",
+      "alt": "Командные игры"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/stolni_tenis_test.jpg",
+      "alt": "Настольный теннис"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/mascot_water_new.webp",
+      "alt": "Маскот - Водные виды спорта"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/vodene_igre_test.webp",
+      "alt": "Плавание"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/vaterpolo_test.webp",
+      "alt": "Водное поло"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/sup_test.webp",
+      "alt": "СУП"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/kajak_test_v2.webp",
+      "alt": "Каякинг"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/snorkeling_test.webp",
+      "alt": "Сноркелинг"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/aquapark_test.webp",
+      "alt": "Водные игры"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/euroclub_sport_1800.webp",
+      "alt": "Спортивный Лагерь"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/crossfit_beach_activities_600.jpg",
+      "alt": "Sports Academy photo 1"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport01.jpg",
+      "alt": "Sports Academy photo 2"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport03.jpg",
+      "alt": "Sports Academy photo 3"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport03a.jpg",
+      "alt": "Sports Academy photo 4"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport04.jpg",
+      "alt": "Sports Academy photo 5"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport_600.jpg",
+      "alt": "Sports Academy photo 6"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sport_900.jpg",
+      "alt": "Sports Academy photo 7"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/programi/sport/gallery/euroclub_sportski_kamp_brodarica_600.jpg",
+      "alt": "Sports Academy photo 8"
+    }
+  ],
+  "videi": [
+    "https://www.euroclub.hr/uploads/programi/sport/sport_naslovnica.mp4",
+    "https://www.euroclub.hr/uploads/programi/adventure/adventure_program_euroclub.mp4"
+  ],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/ru/paket-pri%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B9",
+      "tekst": "Узнать больше о Пакете Приключений"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/oksfordskiy-angliyskiy",
+      "tekst": "ОКСФОРДСКАЯ АНГЛИЙСКАЯ АКАДЕМИЯ"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/tsifrovaya-akademiya",
+      "tekst": "ЦИФРОВАЯ АКАДЕМИЯ"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/iskusstvo-i-moda",
+      "tekst": "ИСКУССТВО И МОДА"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/sport",
+      "tekst": "СПОРТИВНЫЙ ЛАГЕРЬ"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-khorvatskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ ХОРВАТСКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-nemetskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ НЕМЕЦКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-italyanskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ ИТАЛЬЯНСКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-frantsuzskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ ФРАНЦУЗСКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/oksfordskiy-angliyskiy-dlya-podrostkov",
+      "tekst": "ОКСФОРДСКАЯ АНГЛИЙСКАЯ АКАДЕМИЯ"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/tsifrovaya-akademiya",
+      "tekst": "ЦИФРОВАЯ АКАДЕМИЯ"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/liderstvo",
+      "tekst": "ЛИДЕРСТВО И БИЗНЕС"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/mladshiy-animator",
+      "tekst": "МЛАДШИЙ АНИМАТОР"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/iskusstvo-i-moda",
+      "tekst": "ИСКУССТВО И МОДА"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/sport",
+      "tekst": "СПОРТИВНЫЙ ЛАГЕРЬ"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-khorvatskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ ХОРВАТСКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-nemetskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ НЕМЕЦКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-italyanskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ ИТАЛЬЯНСКОГО"
+    },
+    {
+      "href": "https://www.euroclub.hr/ru/lager-frantsuzskogo-yazyka",
+      "tekst": "ИЗУЧЕНИЕ ФРАНЦУЗСКОГО"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Euroclub Спортивный Лагерь",
+      "description": "⭐ Спортивный лагерь на море для детей 7-18 лет. ✅ 15+ видов спорта на суше и море ✅ Лагерь с проживанием ✅ 35+ лет опыта ✅ 24/7 надзор ✅ Сертификат. Забронируй лето!",
+      "url": "https://euroclub.hr/ru/letniy-sportivniy-lager",
+      "image": "https://euroclub.hr/uploads/programi/sport/euroclub_sport_1800.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vodice",
+        "addressLocality": "Šibenik",
+        "addressRegion": "Šibensko-kninska županija",
+        "postalCode": "22010",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.697,
+        "longitude": 15.8637
+      },
+      "telephone": "+385-22-350-600",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    }
+  ],
+  "otisak": "956aafdfc77af3c8"
+}

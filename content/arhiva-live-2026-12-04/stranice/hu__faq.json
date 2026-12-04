@@ -1,0 +1,259 @@
+{
+  "putanja": "/hu/faq",
+  "url": "https://www.euroclub.hr/hu/faq",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hu/faq",
+  "jezik": "hu",
+  "naslov": "Gyakran Ismételt Kérdések - Euroclub | Minden, amit tudnia kell",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://euroclub.hr/hu/faq",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Gyakran Ismételt Kérdések"
+    },
+    {
+      "razina": 3,
+      "tekst": "Milyen korosztály számára alkalmas a tábor?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Kinek nem ajánlott a tábor?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Választhat-e egy táborozó két vagy több workshopot ugyanazon a héten?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Mennyi az optimális tartózkodási idő a táborban?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Melyik programot válasszuk életkortól függően?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Megváltoztathatja-e a gyermek a programot a táborban?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Mi a foglalási folyamat?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Meg fog tanulni a gyermekem angolul a táborban?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Kötelező az órákon való részvétel?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Kötelező az étkezéseken való részvétel?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Milyen a szállás?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Hogyan szervezik a tábor működését?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Hogyan léphetünk kapcsolatba a tábori vezetőkkel?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Mi történik a szolgáltatás lemondása esetén?"
+    },
+    {
+      "razina": 3,
+      "tekst": "Tartalmazza az ár a szállítást?"
+    },
+    {
+      "razina": 3,
+      "tekst": "További kérdés küldése"
+    }
+  ],
+  "tekst": "Gyakran Ismételt Kérdések\nMilyen korosztály számára alkalmas a tábor?\nKinek nem ajánlott a tábor?\nVálaszthat-e egy táborozó két vagy több workshopot ugyanazon a héten?\nMennyi az optimális tartózkodási idő a táborban?\nMelyik programot válasszuk életkortól függően?\nMegváltoztathatja-e a gyermek a programot a táborban?\nMi a foglalási folyamat?\nMeg fog tanulni a gyermekem angolul a táborban?\nKötelező az órákon való részvétel?\nKötelező az étkezéseken való részvétel?\nMilyen a szállás?\nHogyan szervezik a tábor működését?\nHogyan léphetünk kapcsolatba a tábori vezetőkkel?\nMi történik a szolgáltatás lemondása esetén?\nTartalmazza az ár a szállítást?\nTovábbi kérdés küldése\nHa további kérdései vannak, küldje el az office@euroclub.hr címre.",
+  "slike": [],
+  "videi": [],
+  "poveznice": [],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "cca2fe23edc0e2d2"
+}

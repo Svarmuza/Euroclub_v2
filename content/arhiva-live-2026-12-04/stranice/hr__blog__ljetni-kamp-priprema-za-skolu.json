@@ -1,0 +1,233 @@
+{
+  "putanja": "/hr/blog/ljetni-kamp-priprema-za-skolu",
+  "url": "https://www.euroclub.hr/hr/blog/ljetni-kamp-priprema-za-skolu",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/blog/ljetni-kamp-priprema-za-skolu",
+  "jezik": "hr",
+  "naslov": "EuroClub",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/blog/ljetni-kamp-priprema-za-skolu",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Ljetni kamp – najbolja priprema za školu (i život)"
+    },
+    {
+      "razina": 2,
+      "tekst": "1. Učenje samostalnosti"
+    },
+    {
+      "razina": 2,
+      "tekst": "2. Engleski kroz igru i komunikaciju"
+    },
+    {
+      "razina": 2,
+      "tekst": "3. Fokus i disciplina kroz zabavu"
+    },
+    {
+      "razina": 2,
+      "tekst": "4. Samopouzdanje i socijalne vještine"
+    },
+    {
+      "razina": 2,
+      "tekst": "5. Ravnoteža i dobrobit"
+    },
+    {
+      "razina": 3,
+      "tekst": "Zaključak"
+    }
+  ],
+  "tekst": "← BLOG\nLjetni kamp – najbolja priprema za školu (i život)\nObjavljeno: Draft\nHR\n\nKada roditelji čuju „priprema za školu“, pomisle na udžbenike i zadatke. Ali prava priprema počinje puno ranije – kroz iskustva koja jačaju karakter, samopouzdanje i koncentraciju. Ljetni kamp nudi upravo to – učenje bez pritiska, kroz igru i druženje.\n\n1. Učenje samostalnosti\n\nU kampu djeca uče upravljati vremenom i obvezama. Ta samostalnost se direktno preslikava na školu, gdje lakše organiziraju svoje zadaće.\n\n2. Engleski kroz igru i komunikaciju\n\nU Euroclubu djeca komuniciraju na engleskom spontano, kroz igru i radionice. To im daje sigurnost i veliku prednost u školi, bez stresa klasičnog učenja.\n\n3. Fokus i disciplina kroz zabavu\n\nSport i timski zadaci uče ustrajnosti i koncentraciji. Razvijaju navike rada s drugima koje su ključne i za učenje.\n\n4. Samopouzdanje i socijalne vještine\n\nKamp je prilika za izražavanje i prepoznavanje vlastitih sposobnosti. Pohvala za trud stvara trajnu motivaciju koja je važna i u razredu.\n\n5. Ravnoteža i dobrobit\n\nBoravak u prirodi vraća energiju. Djeca u jesen kreću spremnija za izazove – smirenija i sretnija.\n\nZaključak\n\nLjetni kamp nije samo zabava – to je najbolja priprema za školu, ali i za život. Djeca koja nauče snalaziti se i vjerovati u sebe, uče puno više od onoga što piše u udžbeniku.\n\n←\nSvi članci",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/7-12/junior_ljetni_kamp.jpg",
+      "alt": "Ljetni kamp – najbolja priprema za školu (i život)"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "← BLOG"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog",
+      "tekst": "←\nSvi članci"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "02e9ccf2b14163b7"
+}

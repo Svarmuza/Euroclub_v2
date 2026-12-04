@@ -1,0 +1,284 @@
+{
+  "putanja": "/hr/smjestaj",
+  "url": "https://www.euroclub.hr/hr/smjestaj",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/smjestaj",
+  "jezik": "hr",
+  "naslov": "Smještaj - Euroclub | Sigurno i udobno življenje uz more",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/smjestaj",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Euroclub Vodice - smještaj"
+    },
+    {
+      "razina": 2,
+      "tekst": "#Sigurno"
+    },
+    {
+      "razina": 2,
+      "tekst": "#Lokacija"
+    }
+  ],
+  "tekst": "Euroclub Vodice - smještaj\n\nPolaznici Euroclub ljetnog kampa smješteni su unutar kompleksa Imperial u Vodicama.\n\nHotelske sobe: Opremljene su s 4 ležaja (2 kreveta na kat). Sobe su klimatizirane, imaju vlastiti WC, tuš, frižider i balkon. Profesori i voditelji smješteni su na istom katu s djecom, a sve sobe polaznika i osoblja su vidljivo označene kako bi djeca znala kome se obratiti — 24 sata dnevno.\n\nKamp bungalovi: Klimatizirani bungalovi smješteni su 50 metara od hotela i restorana. Svaki se sastoji od 2 spavaće sobe s po 3 ležaja (6 ležaja ukupno), dnevnog boravka, frižidera, kupaonice i terase. Voditelji su smješteni u jedinicama odmah uz djecu.\n\nPrehrana: Svi polaznici jedu zajedno na terasi hotela Imperial. Prehrana je organizirana kao buffet (švedski stol za doručak, ručak i večeru), s istom ponudom jela kao i za ostale goste hotela.\n\nSadržaji: Svi polaznici kampa zajedno koriste vanjski bazen prilagođen svim uzrastima i gradsku plažu koja je od hotela i kampa udaljena 50 metara. Nastava se organizira na otvorenom, u prirodnom hladu borove šume. Za slobodno vrijeme i animaciju na raspolaganju su sportski tereni, igrališta te prostori namijenjeni za druženje i večernje zabave.\n\n#Sigurno\n\nSmještajni prostori Eurocluba nalaze se unutar kompleksa Imperial u Vodicama. Kamp je pod video nadzorom, a za sigurnost polaznika brine se 24-satno osoblje i zaštitarska služba kompleksa.\n\nTijekom boravka, svi polaznici su osigurani, a za njihovu sigurnost 24 sata se brinu njihovi profesori i animatori, noćni čuvar i čuvari plaže. Prva pomoć je u kampu, a dežurna ambulanta je u Vodicama, nekoliko minuta od kompleksa.\n\n#Lokacija\n\nEuroclub Summer Camp se nalazi u Vodicama kod Šibenika, u sklopu kompleksa Imperial. Kamp je smješten uz šljunčanu plažu i vanjski bazen. Nalazimo se u blizini svih većih atrakcija ovog područja, kao što su gradovi Split, Šibenik i Zadar, NP Krka, NP Kornati te brojni drugi lokaliteti i sadržaji (30-60 minuta vožnje). Također bi izdvojili i NP Plitvička Jezera, NP Paklenica, PP Vransko jezero, PP Velebit, a od ostalih obližnjih atrakcija izdvajamo Sokolarski centar, Etno selo Dalmati i Posjetiteljski centar Šibenik u kanalu Sv. Ante.",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/kamp_bungalovi/kampizzraka.webp",
+      "alt": "Euroclub Vodice smještaj - kamp Imperial"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/standard_room.webp",
+      "alt": "Standard hotelska soba s 4 ležaja"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/balkonstandard_(2).webp",
+      "alt": "Balkon standard sobe"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/kupaonicastandard.webp",
+      "alt": "Standard kupaonica"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/kamp_bungalovi/IMG_20260701_121911748_HDR.webp",
+      "alt": "Kamp bungalov — interijeur"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/kamp_bungalovi/IMG_20260701_122027871_HDR.webp",
+      "alt": "Kamp bungalov — dnevni boravak"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/restoran_doru%C4%8Dak.webp",
+      "alt": "Restoran hotela Imperial — buffet doručak"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/kamp_bungalovi/terasa_restoran.webp",
+      "alt": "Terasa restorana Imperial"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/300806-vodice-plaza-hotela-imperial.webp",
+      "alt": "Plaža ispred hotela Imperial"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/vanjskibazen_imperial_5.webp",
+      "alt": "Vanjski bazen Imperial"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/dji_0884_edited.webp",
+      "alt": "Pogled na kamp iz zraka"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/sobe/kamp_bungalovi/kampizzraka.webp",
+      "alt": "Kamp Imperial — panoramski pogled"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija01.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija02.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija03.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija04.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija05.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija06.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija07.jpg",
+      "alt": "Location at Euroclub"
+    },
+    {
+      "src": "https://www.euroclub.hr/uploads/smjestaj/lokacija/euroclub_lokacija08.jpg",
+      "alt": "Location at Euroclub"
+    }
+  ],
+  "videi": [],
+  "poveznice": [],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "3720d90a9b855a3d"
+}

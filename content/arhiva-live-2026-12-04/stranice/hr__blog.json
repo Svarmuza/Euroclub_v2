@@ -1,0 +1,293 @@
+{
+  "putanja": "/hr/blog",
+  "url": "https://www.euroclub.hr/hr/blog",
+  "http": 200,
+  "konacni_url": "https://www.euroclub.hr/hr/blog",
+  "jezik": "hr",
+  "naslov": "EuroClub",
+  "opis": "EuroClub - Međunarodni ljetni kamp engleskog jezika za djecu i mlade. Loading page content...",
+  "og_naslov": "EuroClub",
+  "og_opis": "EuroClub - Loading page content...",
+  "og_slika": "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+  "canonical": "https://www.euroclub.hr/hr/blog",
+  "hreflang": [
+    {
+      "jezik": "hr",
+      "url": "https://www.euroclub.hr/hr"
+    },
+    {
+      "jezik": "en",
+      "url": "https://www.euroclub.hr/en"
+    },
+    {
+      "jezik": "de",
+      "url": "https://www.euroclub.hr/de"
+    },
+    {
+      "jezik": "it",
+      "url": "https://www.euroclub.hr/it"
+    },
+    {
+      "jezik": "fr",
+      "url": "https://www.euroclub.hr/fr"
+    },
+    {
+      "jezik": "hu",
+      "url": "https://www.euroclub.hr/hu"
+    },
+    {
+      "jezik": "cs",
+      "url": "https://www.euroclub.hr/cs"
+    },
+    {
+      "jezik": "pl",
+      "url": "https://www.euroclub.hr/pl"
+    },
+    {
+      "jezik": "ru",
+      "url": "https://www.euroclub.hr/ru"
+    },
+    {
+      "jezik": "sl",
+      "url": "https://www.euroclub.hr/sl"
+    },
+    {
+      "jezik": "x-default",
+      "url": "https://www.euroclub.hr/hr"
+    }
+  ],
+  "naslovi": [
+    {
+      "razina": 1,
+      "tekst": "Euroclub Blog"
+    },
+    {
+      "razina": 2,
+      "tekst": "135.000 djece ne može biti u krivu – Evo zašto je Euroclub godinama izbor broj 1!"
+    },
+    {
+      "razina": 2,
+      "tekst": "Roditelji, pažnja: Što se stvarno događa s djecom nakon ljetnog kampa?"
+    },
+    {
+      "razina": 2,
+      "tekst": "Što djeca zapravo nauče u ljetnom kampu (a ne piše u programu)"
+    },
+    {
+      "razina": 2,
+      "tekst": "Više od igre: zašto odabrati Adventure paket za svoje dijete"
+    },
+    {
+      "razina": 2,
+      "tekst": "Ljetni kamp – najbolja priprema za školu (i život)"
+    },
+    {
+      "razina": 2,
+      "tekst": "Kamp kao škola života: 10 stvari koje djeca nauče izvan učionice"
+    },
+    {
+      "razina": 2,
+      "tekst": "Digitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana"
+    },
+    {
+      "razina": 2,
+      "tekst": "Prvi put u kamp? Ovi znakovi govore da je dijete spremno (čak i ako vi niste)!"
+    }
+  ],
+  "tekst": "Euroclub Blog\n\nNajnovije vijesti, savjeti i priče iz našeg ljetnog kampa.\n\nHR\nDraft\n135.000 djece ne može biti u krivu – Evo zašto je Euroclub godinama izbor broj 1!\n\nS 35 godina tradicije, Euroclub je više od ljetnog kampa. Otkrijte 10 razloga zašto smo prvi izbor za tisuće roditelja i djece svake godine.\n\nPročitaj više\n→\nHR\nDraft\nRoditelji, pažnja: Što se stvarno događa s djecom nakon ljetnog kampa?\n\nLjeto je doba za odmor, ali i za rast. Saznajte zašto ljetni kampovi nude savršenu priliku za razvoj samostalnosti, sklapanje prijateljstava i bijeg od ekrana.\n\nPročitaj više\n→\nHR\nDraft\nŠto djeca zapravo nauče u ljetnom kampu (a ne piše u programu)\n\nIza sportskih igara i radionica kriju se životne lekcije. Saznajte kojih 5 važnih vještina djeca stječu u kampu, a koje se ne vide u brošurama.\n\nPročitaj više\n→\nHR\nDraft\nViše od igre: zašto odabrati Adventure paket za svoje dijete\n\nAvantura, priroda i adrenalin! Otkrijte zašto je Adventure paket u Euroclubu nezaboravno iskustvo koje budi znatiželju i hrabrost.\n\nPročitaj više\n→\nHR\nDraft\nLjetni kamp – najbolja priprema za školu (i život)\n\nPriprema za školu nisu samo udžbenici. Saznajte kako kamp gradi karakter, fokus i navike koje pomažu djeci u školskim klupama.\n\nPročitaj više\n→\nHR\nDraft\nKamp kao škola života: 10 stvari koje djeca nauče izvan učionice\n\nUčionice su važne, ali život ima svoje lekcije. Pročitajte 10 životnih vještina koje djeca stječu u kampu kroz iskustvo i igru.\n\nPročitaj više\n→\nHR\nDraft\nDigitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana\n\nManje ekrana, više života. Saznajte kako ljetni kamp pomaže djeci da se ponovno povežu sa stvarnim svijetom, prirodom i prijateljima.\n\nPročitaj više\n→\nHR\nDraft\nPrvi put u kamp? Ovi znakovi govore da je dijete spremno (čak i ako vi niste)!\n\nPrvi odlazak djeteta u ljetni kamp velika je prekretnica. Saznajte koji znakovi otkrivaju da je vaše dijete spremno za ovu avanturu.\n\nPročitaj više\n→",
+  "slike": [
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/naslovnica/galerija/plaza06.jpg",
+      "alt": "135.000 djece ne može biti u krivu – Evo zašto je Euroclub godinama izbor broj 1!"
+    },
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/naslovnica/Euroclub_youth_summer_camp.png",
+      "alt": "Roditelji, pažnja: Što se stvarno događa s djecom nakon ljetnog kampa?"
+    },
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/naslovnica/galerija/euroclub_oxford.jpg",
+      "alt": "Što djeca zapravo nauče u ljetnom kampu (a ne piše u programu)"
+    },
+    {
+      "src": "https://www.euroclub.hr/images/blog/adventure-featured.jpg",
+      "alt": "Više od igre: zašto odabrati Adventure paket za svoje dijete"
+    },
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/7-12/junior_ljetni_kamp.jpg",
+      "alt": "Ljetni kamp – najbolja priprema za školu (i život)"
+    },
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/7-12/ljetni_kamp_za_djecu_euroclub.jpg",
+      "alt": "Kamp kao škola života: 10 stvari koje djeca nauče izvan učionice"
+    },
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/naslovnica/galerija/euroclub_sport_1800.webp",
+      "alt": "Digitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana"
+    },
+    {
+      "src": "https://www.euroclub.hr/api/media/serve/12-17/euroclub_teen_ljetni_kamp01.jpg",
+      "alt": "Prvi put u kamp? Ovi znakovi govore da je dijete spremno (čak i ako vi niste)!"
+    }
+  ],
+  "videi": [],
+  "poveznice": [
+    {
+      "href": "https://www.euroclub.hr/hr/blog/zasto-odabrati-euroclub-ljetni-kamp",
+      "tekst": "HR\nDraft\n135.000 djece ne može biti u krivu – Evo zašto je Euroclub godinama izbor broj 1!\n\nS 35 godina tradicije, Euroclub je više od ljetnog kampa. Otkrijte 10 razloga zašto smo prvi izbor za tisuće roditelja i djece svake godine.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/dobrobiti-ljetnog-kampa-za-djecu",
+      "tekst": "HR\nDraft\nRoditelji, pažnja: Što se stvarno događa s djecom nakon ljetnog kampa?\n\nLjeto je doba za odmor, ali i za rast. Saznajte zašto ljetni kampovi nude savršenu priliku za razvoj samostalnosti, sklapanje prijateljstava i bijeg od ekrana.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/sto-djeca-nauce-u-kampu",
+      "tekst": "HR\nDraft\nŠto djeca zapravo nauče u ljetnom kampu (a ne piše u programu)\n\nIza sportskih igara i radionica kriju se životne lekcije. Saznajte kojih 5 važnih vještina djeca stječu u kampu, a koje se ne vide u brošurama.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/zasto-odabrati-adventure-paket",
+      "tekst": "HR\nDraft\nViše od igre: zašto odabrati Adventure paket za svoje dijete\n\nAvantura, priroda i adrenalin! Otkrijte zašto je Adventure paket u Euroclubu nezaboravno iskustvo koje budi znatiželju i hrabrost.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/ljetni-kamp-priprema-za-skolu",
+      "tekst": "HR\nDraft\nLjetni kamp – najbolja priprema za školu (i život)\n\nPriprema za školu nisu samo udžbenici. Saznajte kako kamp gradi karakter, fokus i navike koje pomažu djeci u školskim klupama.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/kamp-kao-skola-zivota",
+      "tekst": "HR\nDraft\nKamp kao škola života: 10 stvari koje djeca nauče izvan učionice\n\nUčionice su važne, ali život ima svoje lekcije. Pročitajte 10 životnih vještina koje djeca stječu u kampu kroz iskustvo i igru.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/digitalni-detoks-za-djecu-u-kampu",
+      "tekst": "HR\nDraft\nDigitalni detoks za djecu: zašto je kamp najbolji odmor od ekrana\n\nManje ekrana, više života. Saznajte kako ljetni kamp pomaže djeci da se ponovno povežu sa stvarnim svijetom, prirodom i prijateljima.\n\nPročitaj više\n→"
+    },
+    {
+      "href": "https://www.euroclub.hr/hr/blog/prvi-put-u-kamp-znakovi-spremnosti",
+      "tekst": "HR\nDraft\nPrvi put u kamp? Ovi znakovi govore da je dijete spremno (čak i ako vi niste)!\n\nPrvi odlazak djeteta u ljetni kamp velika je prekretnica. Saznajte koji znakovi otkrivaju da je vaše dijete spremno za ovu avanturu.\n\nPročitaj više\n→"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "TravelAgency",
+        "EducationalOrganization",
+        "Camp"
+      ],
+      "name": "Euroclub",
+      "alternateName": "Euroclub Language Camp",
+      "description": "Međunarodni ljetni kamp engleskog jezika za djecu i mlade od 7 do 18 godina u Vodicama, Hrvatska. Nezaboravno iskustvo učenja jezika uz avanture na Jadranskom moru.",
+      "url": "https://www.euroclub.hr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.euroclub.hr/attached_assets/logo.webp",
+        "width": 300,
+        "height": 100
+      },
+      "image": [
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_beach.jpg",
+        "https://www.euroclub.hr/uploads/naslovnica/euroclub_friends.png",
+        "https://www.euroclub.hr/uploads/about/euroclub_brodarica.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vatroslava Lisinskog 2",
+        "addressLocality": "Vodice",
+        "addressRegion": "Šibenik-Knin",
+        "postalCode": "22211",
+        "addressCountry": "HR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.7350",
+        "longitude": "15.9214"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "Croatian",
+          "English",
+          "German",
+          "Italian",
+          "French"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Junior Program (7-12 godina)",
+          "description": "Ljetni kamp engleskog jezika za djecu od 7 do 12 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Teen Program (13-18 godina)",
+          "description": "Ljetni kamp engleskog jezika za tinejdžere od 13 do 17 godina",
+          "category": "Language Learning",
+          "priceRange": "€€",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Language Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Oxford English Academy",
+            "description": "Premium program engleskog jezika s Oxford metodologijom"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sports Academy",
+            "description": "Kombinacija jezika i sportskih aktivnosti"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Digital Academy",
+            "description": "Moderni pristup učenju jezika kroz digitalne tehnologije"
+          }
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Smještaj s privatnim kupaonicama",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Vodeni sportovi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "24/7 nadzor",
+          "value": true
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5"
+      },
+      "foundingDate": "1991",
+      "slogan": "Ljeto koje nikad nećeš zaboraviti!",
+      "knowsAbout": [
+        "English Language Learning",
+        "Summer Camps",
+        "Youth Education",
+        "Croatian Adriatic Coast",
+        "Water Sports",
+        "International Education"
+      ],
+      "serviceArea": {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    }
+  ],
+  "otisak": "40e8aaaa177dbd7e"
+}
