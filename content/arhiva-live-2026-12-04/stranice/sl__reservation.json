@@ -191,5 +191,19 @@
       }
     }
   ],
-  "otisak": "62b9a70b00aae409"
+  "otisak": "62b9a70b00aae409",
+  "harmonike": [
+    {
+      "naslov": "Select start date",
+      "sadrzaj": "20.06.\n27.06.\n04.07.\n11.07.\n18.07.\n25.07."
+    },
+    {
+      "naslov": "Select stay duration",
+      "sadrzaj": "1 week\n2 weeks\n3 weeks\n4 weeks\n5 weeks\n6 weeks\n7 weeks\n8 weeks"
+    },
+    {
+      "naslov": "Select an option",
+      "sadrzaj": "Social Media\nAI Recommendation\nReferral code (optional)\nFriends/Family\nGoogle Search\nAdvertising\nOther"
+    }
+  ]
 }

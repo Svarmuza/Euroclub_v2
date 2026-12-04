@@ -207,5 +207,19 @@
       }
     }
   ],
-  "otisak": "93831743584e7040"
+  "otisak": "93831743584e7040",
+  "harmonike": [
+    {
+      "naslov": "Vyberte datum",
+      "sadrzaj": "20.06.\n27.06.\n04.07.\n11.07.\n18.07.\n25.07."
+    },
+    {
+      "naslov": "Vyberte délku",
+      "sadrzaj": "1 týden\n2 týdny\n3 týdny\n4 týdny\n5 týdnů\n6 týdnů\n7 týdnů\n8 týdnů"
+    },
+    {
+      "naslov": "Vyberte možnost",
+      "sadrzaj": "Sociální sítě\nDoporučení od AI\nPřátelé\nDoporučení (kód)\nGoogle\nReklama\nJiné"
+    }
+  ]
 }

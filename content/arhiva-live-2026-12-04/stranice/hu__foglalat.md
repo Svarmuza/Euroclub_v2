@@ -54,3 +54,34 @@ Tovább
 
 ## Slike
 
+## Harmonike (pitanja i odgovori)
+
+### Válasszon kezdési dátumot
+
+20.06.
+27.06.
+04.07.
+11.07.
+18.07.
+25.07.
+
+### Válasszon időtartamot
+
+1 hét
+2 hét
+3 hét
+4 hét
+5 hét
+6 hét
+7 hét
+8 hét
+
+### Válasszon egy opciót
+
+Közösségi média
+AI ajánlás
+Ajánló kód (nem kötelező)
+Barátok/Család
+Google keresés
+Hirdetés
+Egyéb

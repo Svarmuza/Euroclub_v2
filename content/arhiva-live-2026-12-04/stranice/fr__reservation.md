@@ -54,3 +54,34 @@ Questions ou notes spéciales
 
 ## Slike
 
+## Harmonike (pitanja i odgovori)
+
+### Sélectionnez une date de début
+
+20.06.
+27.06.
+04.07.
+11.07.
+18.07.
+25.07.
+
+### Sélectionnez la durée du séjour
+
+1 semaine
+2 semaines
+3 semaines
+4 semaines
+5 semaines
+6 semaines
+7 semaines
+8 semaines
+
+### Sélectionnez une option
+
+Réseaux sociaux
+Recommandation IA
+Code de parrainage (facultatif)
+Amis/Famille
+Recherche Google
+Publicité
+Autre

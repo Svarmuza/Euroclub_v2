@@ -8,7 +8,7 @@ Snimka svih javnih stranica live stranice (lokacija Brodarica, sezone 2026/2027)
 | Datoteka | Što je |
 |---|---|
 | `indeks.csv` | Svaki arhivirani URL: konačni URL, HTTP status, jezik, naslov, broj znakova, otisak teksta, datoteka; `alias=da` znači da URL prikazuje istu stranicu kao neki drugi |
-| `stranice/*.json` | Po stranici: naslov, meta opis, canonical, hreflang, naslovi (h1–h4), cijeli vidljivi tekst (s otvorenim harmonikama), slike s opisima, videi, poveznice, strukturirani podaci |
+| `stranice/*.json` | Po stranici: naslov, meta opis, canonical, hreflang, naslovi (h1–h4), cijeli vidljivi tekst, slike s opisima, videi, poveznice, strukturirani podaci; polje `harmonike` sadrži svako pitanje i odgovor otvoren jedan po jedan (19 stranica, 224 stavke) |
 | `stranice/*.md` | Isti tekst u čitljivom obliku |
 | `blog/objave-hr.json`, `blog/objave-en.json` | Blog objave u cijelosti, kako ih vraća javni API |
 | `popis-url.csv` | Popis URL-ova s odlukom za web 2027 (zadatak F0-3) |
@@ -27,5 +27,6 @@ Izvorni kod te verzije stranice: repo `Svarmuza/ECv1_12mj`, commit `888be524` (m
 
 ```bash
 CHROMIUM_PATH=<chrome-headless-shell> node scripts/arhiva/arhiviraj-live.mjs <izlazna-mapa> <App.tsx> [--screens <mapa>]
+node scripts/arhiva/arhiviraj-harmonike.mjs <izlazna-mapa>
 python3 scripts/arhiva/popis-url.py <App.tsx> <indeks.csv> <polazno-stanje.json> <sitemap.xml> > popis-url.csv
 ```

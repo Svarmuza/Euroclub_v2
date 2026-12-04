@@ -58,3 +58,34 @@ Uložit a pokračovat
 
 ## Slike
 
+## Harmonike (pitanja i odgovori)
+
+### Vyberte datum
+
+20.06.
+27.06.
+04.07.
+11.07.
+18.07.
+25.07.
+
+### Vyberte délku
+
+1 týden
+2 týdny
+3 týdny
+4 týdny
+5 týdnů
+6 týdnů
+7 týdnů
+8 týdnů
+
+### Vyberte možnost
+
+Sociální sítě
+Doporučení od AI
+Přátelé
+Doporučení (kód)
+Google
+Reklama
+Jiné

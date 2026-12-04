@@ -191,5 +191,19 @@
       }
     }
   ],
-  "otisak": "4f8c2710b0954ae8"
+  "otisak": "4f8c2710b0954ae8",
+  "harmonike": [
+    {
+      "naslov": "Válasszon kezdési dátumot",
+      "sadrzaj": "20.06.\n27.06.\n04.07.\n11.07.\n18.07.\n25.07."
+    },
+    {
+      "naslov": "Válasszon időtartamot",
+      "sadrzaj": "1 hét\n2 hét\n3 hét\n4 hét\n5 hét\n6 hét\n7 hét\n8 hét"
+    },
+    {
+      "naslov": "Válasszon egy opciót",
+      "sadrzaj": "Közösségi média\nAI ajánlás\nAjánló kód (nem kötelező)\nBarátok/Család\nGoogle keresés\nHirdetés\nEgyéb"
+    }
+  ]
 }

@@ -50,3 +50,33 @@ Prossimo Passo
 
 ## Slike
 
+## Harmonike (pitanja i odgovori)
+
+### Seleziona data di inizio
+
+20.06.
+27.06.
+04.07.
+11.07.
+18.07.
+25.07.
+
+### Seleziona durata
+
+1 settimana
+2 settimane
+3 settimane
+4 settimane
+5 settimane
+6 settimane
+
+### Seleziona un'opzione
+
+Ricerca Google
+Facebook
+Instagram
+Codice invito (opzionale)
+Amici/Famiglia
+Scuola
+Anno precedente
+Altro

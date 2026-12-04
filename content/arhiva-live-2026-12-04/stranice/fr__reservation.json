@@ -191,5 +191,19 @@
       }
     }
   ],
-  "otisak": "53f9a11d669bb11e"
+  "otisak": "53f9a11d669bb11e",
+  "harmonike": [
+    {
+      "naslov": "Sélectionnez une date de début",
+      "sadrzaj": "20.06.\n27.06.\n04.07.\n11.07.\n18.07.\n25.07."
+    },
+    {
+      "naslov": "Sélectionnez la durée du séjour",
+      "sadrzaj": "1 semaine\n2 semaines\n3 semaines\n4 semaines\n5 semaines\n6 semaines\n7 semaines\n8 semaines"
+    },
+    {
+      "naslov": "Sélectionnez une option",
+      "sadrzaj": "Réseaux sociaux\nRecommandation IA\nCode de parrainage (facultatif)\nAmis/Famille\nRecherche Google\nPublicité\nAutre"
+    }
+  ]
 }
