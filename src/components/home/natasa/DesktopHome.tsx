@@ -144,12 +144,17 @@ export default function DesktopHome({ onOpenBooking, onOpenVideo }: DesktopHomeP
         <div className="hidden lg:block bg-white text-[#002B6B] overflow-x-hidden">
             {/* ==================== 1. HERO ==================== */}
             <section className="relative w-full min-h-[540px] flex items-center overflow-hidden bg-[#004A99]">
-                {/* Full-bleed summer photo */}
-                <img
-                    src={HOME_IMAGES.heroDesktop}
-                    alt="Euroclub ljetni kamp Vodice"
+                {/* Full-bleed summer background video with instant poster fallback */}
+                <video
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    poster={HOME_IMAGES.heroDesktop}
                     className="absolute inset-0 w-full h-full object-cover object-center"
-                />
+                >
+                    <source src={HOME_IMAGES.heroVideo} type="video/mp4" />
+                </video>
                 {/* Vibrant Adriatic blue gradient scrim for crisp readability */}
                 <div className="absolute inset-0 bg-gradient-to-r from-[#003A82]/75 via-[#0066B8]/25 to-[#004A99]/40" />
                 <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#005EB8]/90 via-[#0074D9]/45 to-transparent" />

@@ -18,6 +18,7 @@ export const EUROCLUB_CONTACT = {
 };
 
 export const HOME_IMAGES = {
+    heroVideo: '/uploads/naslovnica/video_2025_naslovnica.mp4',
     heroDesktop: '/uploads/vodice/hero-2027.webp',
     heroMobile: '/uploads/vodice/hero-2027.webp',
     languageAcademy: '/uploads/programi/oxford/euroclub_oxford_english.webp',

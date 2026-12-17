@@ -133,13 +133,18 @@ export default function MobileHome({ onOpenBooking, onOpenVideo }: MobileHomePro
         <div className="block lg:hidden bg-white text-[#002B6B] overflow-x-hidden">
             {/* ==================== 1. MOBILE HERO ==================== */}
             <section className="relative bg-gradient-to-b from-[#0055A6] via-[#003175] to-[#001F54] text-white overflow-hidden">
-                {/* Top vibrant summer photo fading into deep Euroclub blue */}
+                {/* Top vibrant summer video fading into deep Euroclub blue */}
                 <div className="relative h-64 w-full">
-                    <img
-                        src={HOME_IMAGES.heroMobile}
-                        alt="Euroclub ljetni kamp Vodice"
+                    <video
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        poster={HOME_IMAGES.heroMobile}
                         className="w-full h-full object-cover object-center"
-                    />
+                    >
+                        <source src={HOME_IMAGES.heroVideo} type="video/mp4" />
+                    </video>
                     <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#003175]/35 to-[#003175]" />
                 </div>
 
