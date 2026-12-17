@@ -40,9 +40,10 @@ module.exports = {
         accent: 'var(--color-pine)',
       },
       fontFamily: {
-        sans: ['Rubik', 'sans-serif'],
-        heading: ['Rubik', 'sans-serif'],
-        body: ['Rubik', 'sans-serif'],
+        sans: ['var(--font-rubik)', 'sans-serif'],
+        heading: ['var(--font-rubik)', 'sans-serif'],
+        body: ['var(--font-rubik)', 'sans-serif'],
+        hand: ['var(--font-kalam)', 'cursive'],
       },
       fontWeight: {
         regular: '400',

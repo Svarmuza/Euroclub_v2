@@ -10,6 +10,7 @@ import ScrollToTop from '@/components/ScrollToTop';
 import MobileContactFooter from '@/components/MobileContactFooter';
 import Script from 'next/script';
 import '../globals.css';
+import { rubik, kalam } from '../fonts';
 
 import { Toaster } from 'sonner';
 
@@ -32,7 +33,7 @@ export default async function LocaleLayout({
     const messages = await getMessages();
 
     return (
-        <html lang={locale} suppressHydrationWarning>
+        <html lang={locale} suppressHydrationWarning className={`${rubik.variable} ${kalam.variable}`}>
             <head>
                 {/* Google Consent Mode v2: Default state set to denied */}
                 <Script id="consent-mode" strategy="beforeInteractive">
@@ -188,7 +189,7 @@ export default async function LocaleLayout({
                 <NextIntlClientProvider messages={messages}>
                     <PageViewTracker />
                     <Navbar />
-                    <main className="flex-grow pt-20">
+                    <main className="flex-grow pt-[72px]">
                         {children}
                     </main>
                     <Footer />
